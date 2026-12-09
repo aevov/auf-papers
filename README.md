@@ -26,8 +26,13 @@ For the record of the global research community and institutional auditing, AUF 
 
 ## ✦ October–December 2026 Archive Expansion (added 2026-12-09)
 
-- Chapters 49–52 formalize the priority documents of the October–December 2026 research window: Millennium Prize priority (YM-1, NS-1), the Lattice Cascade dimensional mapping to the E₈ root vectors, the dual-brain (Pulse / Braid) substrate with toroidal field recirculation, and the Wave-4 certification standard graded by Neuronance v4.0.
-- `papers-2026-10-12/` carries 57 generated PDFs from that window with `PAPER-MANIFEST.md` (per-file sha256). Included: four legal-administrative notices, transmitted by email in the covered window with no response received, published as dated stated positions per the owner's ruling of 2026-12-09.
+- Chapters 49–52 formalize the priority documents of the October–December 2026 research window:
+  - [Chapter 49 — Millennium Prize Priority: Yang–Mills (YM-1) and Navier–Stokes (NS-1)](49_millennium_prize_priority.html)
+  - [Chapter 50 — The Lattice Cascade: Dimensional Rungs Mapped to E₈ Root Vectors](50_lattice_cascade_dimensional_mapping.html)
+  - [Chapter 51 — The Symmetric Dual-Brain Substrate and Toroidal Field Recirculation](51_dual_brain_pulse_braid_toroidal_field.html)
+  - [Chapter 52 — Wave-4 Certification and the Neuronance v4.0 Verification Standard](52_wave4_certification_verification.html)
+- `papers-2026-10-12/` carries 57 generated PDFs from that window with [PAPER-MANIFEST.md](papers-2026-10-12/PAPER-MANIFEST.md) (per-file sha256). Included: four legal-administrative notices, transmitted by email in the covered window with no response received, published as dated stated positions per the owner's ruling of 2026-12-09; their issue dates as printed in each PDF are tabulated in the manifest.
+- Volume II of the sovereign-law case logs, referenced at the close of Chapter 44, is not part of this archive and is not published here.
 - Related estate: the two-layer quantum internet / quantum web paper is version-locked at [github.com/aevov/quantum-internet](https://github.com/aevov/quantum-internet); the wave ladder and repository reference index at [github.com/aevov/quantum-web-standards](https://github.com/aevov/quantum-web-standards).
 
 ## ✦ Provenance

@@ -17,11 +17,26 @@ export is titled "Overview conversation with gemini.txt" (1,088 lines).
   bundle (sealed artifacts: none edited). `wave-1-to-7-scale-and-neurosymbolic-origins-report.pdf`
   is superseded by its `-v2` revision and is recorded here with its digest but
   not published.
-- Ten of the sealed PDFs carry a superseded author-name form on their title
-  or signature pages ("Babatope Yishai Afolabi" or "Babatope Jesse Afolabi").
-  The owner's current legal-author name is "Babatope Afolabi"
-  (ORCID 0009-0002-9146-2587). The files stay byte-identical to the bundle;
-  the affected names are marked in the Title / notes column with [NAME-FORM].
+- Ten of the sealed PDFs carry a superseded variant of the author's legal name on
+  their title or signature pages. The owner's current legal-author name is
+  "Babatope Afolabi" (ORCID 0009-0002-9146-2587). The files stay byte-identical to
+  the bundle; the affected rows are marked in the Title / notes column with
+  [NAME-FORM], and reading the marked file shows the variant on its face.
+
+## Dated record of the four legal-administrative notices
+
+Issue dates below are read from the extracted text of each published PDF. The
+transmission history is the owner's statement of 2026-12-09 and is not evidenced by
+any file in this bundle:
+
+- `sophontic-ai-cease-and-desist-notice.pdf` — `DATE: October 22, 2026`; the notice
+  sets its compliance deadline at 14 days from receipt, stated as
+  November 5, 2026, 17:00 UTC.
+- `formal-legal-complaint-web3-schema-evidence.pdf` — `Dated: October 22, 2026`.
+- `investor-notice-schema-lineage-analysis.pdf` — dated October 22, 2026.
+- `jev-investor-warning-and-schema-derivation-paper.pdf` — carries no date in its
+  text; it is placed in this window by the bundle export stamp of 2026-12-09.
+- No response to any of the four is recorded by the owner as of 2026-12-09.
 - IP-boundary scan of the extracted text of all 58 PDFs: zero hits against the
   restricted mechanism categories of the disclosure register (the withheld
   transport-lock internals, the container format's magic byte string, and the
