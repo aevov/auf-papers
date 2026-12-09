@@ -24,6 +24,12 @@ For the record of the global research community and institutional auditing, AUF 
 - **Millennium Prize Solutions**: DOI: 10.5281/zenodo.19226112
 - **BLOOM XAI Framework**: DOI: 10.5281/zenodo.19244983
 
+## ✦ October–December 2026 Archive Expansion (added 2026-12-09)
+
+- Chapters 49–52 formalize the priority documents of the October–December 2026 research window: Millennium Prize priority (YM-1, NS-1), the Lattice Cascade dimensional mapping to the E₈ root vectors, the dual-brain (Pulse / Braid) substrate with toroidal field recirculation, and the Wave-4 certification standard graded by Neuronance v4.0.
+- `papers-2026-10-12/` carries 57 generated PDFs from that window with `PAPER-MANIFEST.md` (per-file sha256). Included: four legal-administrative notices, transmitted by email in the covered window with no response received, published as dated stated positions per the owner's ruling of 2026-12-09.
+- Related estate: the two-layer quantum internet / quantum web paper is version-locked at [github.com/aevov/quantum-internet](https://github.com/aevov/quantum-internet); the wave ladder and repository reference index at [github.com/aevov/quantum-web-standards](https://github.com/aevov/quantum-web-standards).
+
 ## ✦ Provenance
 - **Initial Manifestation (Jan, 2025)**: [[github.com/aevov/aevov](https://github.com/aevov/NeuroSymbolic-Cognition-for-Physical-Thermodynamic-Organism-Substrate)]([https://github.com/aevov/aevov](https://github.com/aevov/NeuroSymbolic-Cognition-for-Physical-Thermodynamic-Organism-Substrate))
 - **Root Manifestation (August, 2025)**: [github.com/aevov/aevov](https://github.com/aevov/aevov)
