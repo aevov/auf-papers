@@ -36,10 +36,25 @@ For the record of the global research community and institutional auditing, AUF 
 - Related estate: the two-layer quantum internet / quantum web paper is version-locked at [github.com/aevov/quantum-internet](https://github.com/aevov/quantum-internet); the wave ladder and repository reference index at [github.com/aevov/quantum-web-standards](https://github.com/aevov/quantum-web-standards).
 
 ## ✦ Provenance
-- **Initial Manifestation (Jan, 2025)**: [[github.com/aevov/aevov](https://github.com/aevov/NeuroSymbolic-Cognition-for-Physical-Thermodynamic-Organism-Substrate)]([https://github.com/aevov/aevov](https://github.com/aevov/NeuroSymbolic-Cognition-for-Physical-Thermodynamic-Organism-Substrate))
-- **Root Manifestation (August, 2025)**: [github.com/aevov/aevov](https://github.com/aevov/aevov)
+- **Initial Manifestation (Jan, 2025)**: [github.com/aevov/NeuroSymbolic-Cognition-for-Physical-Thermodynamic-Organism-Substrate](https://github.com/aevov/NeuroSymbolic-Cognition-for-Physical-Thermodynamic-Organism-Substrate)
+- **Root Manifestation (August, 2025)**: [github.com/aevov/Aevov-NeuroSymbolic-NeuroResonance-root](https://github.com/aevov/Aevov-NeuroSymbolic-NeuroResonance-root)
 - **Primary Public Manifestation (February 1, 2026)**: [github.com/aevov/afolabi-unified-framework](https://github.com/aevov/afolabi-unified-framework)
 - **Technical Notice (March 13, 2026)**: Formal disclosure transmitted via Meta-owned infrastructure.
+
+Reads behind the rows above, taken anonymously on 2026-12-09:
+
+- `github.com/aevov/aevov` answers HTTP 301 to
+  `github.com/aevov/Aevov-NeuroSymbolic-NeuroResonance-root` (read at 2026-12-09T23:55:08Z). The Root
+  Manifestation row prints that repository's current name, so the link resolves in one request.
+- `Aevov-NeuroSymbolic-NeuroResonance-root` was created 2025-07-28T19:43:54Z and its first commit
+  `b3dd6f86` is dated 2025-07-28T18:50:19Z. The repository's own record is July 2025; the row's
+  August 2025 stamp is the owner's provenance label and is left unchanged here.
+- `NeuroSymbolic-Cognition-for-Physical-Thermodynamic-Organism-Substrate` was created
+  2025-01-17T23:07:24Z, the January 2025 date in the Initial Manifestation row. That row previously
+  nested one markdown link inside another, so its printed text (`github.com/aevov/aevov`) and its
+  target disagreed. Both rows are now a single link whose text matches its target.
+- `afolabi-unified-framework` was created 2026-02-02T07:17:54Z, within one day of the February 1,
+  2026 date in the Primary Public Manifestation row.
 
 ---
 *Manifested by Supernova (✦ Baba) // Coherent Reality Management*
