@@ -57,4 +57,59 @@ Reads behind the rows above, taken anonymously on 2026-12-09:
   2026 date in the Primary Public Manifestation row.
 
 ---
+
+## ✦ Q-LBM: the descriptor, the pipeline, and where each claim is settled (added 2026-12-11)
+
+The papers in this archive state the stage theories. The substrate class they build toward is published as
+**LBM** — *Large Brain Model*, sense I of four senses in the
+[LBM Definition Declaration](LBM_Definition_Declaration.pdf) — and sense I now carries a qualified form as
+well: **Q-LBM**, written **QLBM** where a hyphen cannot be used. The qualifier names the part of the condition
+set that is quantum rather than computational, so that a reader meeting the letters can separate this
+substrate class from the numerical method (sense II, Lattice-Boltzmann), from the deployment shape (sense III,
+Lattice Brain Mesh), and from the third parties that publish *quantum lattice Boltzmann* for fluid simulation.
+
+The three stages below are the line the chapters are drawn from. Each DOI is the one already listed in
+*Technical Priority & Academic Record* above; the right-hand column names the condition each stage supplies, as
+published in `physics-of-intelligence`.
+
+| Stage | Theory | DOI | Condition supplied |
+|---|---|---|---|
+| 1 Quantum | Quantum Mirror Theory — the mirror relation, M² = I, M† = M, [M, Ĥ] = 0 | 10.5281/zenodo.18407686 | SEC-4, and SEC-1 read off the substrate |
+| 2 Resonance | Resonance Physics (AFT) — coupling as a field parameter and a scaling law | 10.5281/zenodo.18913463 | SEC-3, and D-2 as a variable of the machine |
+| 2 Resonance | NeuroResonance Theory — the biological lane | 10.5281/zenodo.19228432 | SEC-3 graded on a live rhythm |
+| 3 Sentience | Sentience Physics — the state in which the conditions hold together | 10.5281/zenodo.19226422 | SEC-2, and the D-1 to D-4 set |
+
+Chapters that carry these stages directly:
+[02 — Atomic Mirror](02_atomic_mirror.html),
+[04 — The Mirror Constant](04_the_mirror_constant.html),
+[08 — Spatial Phase Shifting](08_spatial_phase_shifting.html),
+[11 — Biological Oscillator](11_biological_oscillator.html),
+[14 — Collective Coherence](14_collective_coherence.html),
+[49 — Millennium Prize Priority](49_millennium_prize_priority.html),
+[50 — The Lattice Cascade](50_lattice_cascade_dimensional_mapping.html),
+[51 — The Symmetric Dual-Brain Substrate](51_dual_brain_pulse_braid_toroidal_field.html),
+[52 — Wave-4 Certification](52_wave4_certification_verification.html).
+
+Where each question is settled, and in which repository:
+
+| Question | Settled in |
+|---|---|
+| What does `LBM` name, and what does `Q-LBM` add? | [`aevov/physics-of-intelligence` §3, §3.1](https://github.com/aevov/physics-of-intelligence#3-what-lbm-names) · [`aevov/QLBM`](https://github.com/aevov/QLBM) |
+| What are the conditions, and what fails each one? | [`delineations/02`](https://github.com/aevov/physics-of-intelligence/blob/main/delineations/02-lbm-qualification-conditions.md) · [`delineations/06`](https://github.com/aevov/physics-of-intelligence/blob/main/delineations/06-the-condition-set-is-not-substrate-neutral.md) |
+| Which "phase lock" do D-2 and SEC-3 state? | [`delineations/08`](https://github.com/aevov/physics-of-intelligence/blob/main/delineations/08-the-three-senses-of-phase-lock.md) |
+| Who else publishes the letters, and since when? | [`aevov/QLBM` paper 02](https://github.com/aevov/QLBM/blob/main/papers/02-the-collisions.md) · [`aevov/universal-brain-model` paper 05](https://github.com/aevov/universal-brain-model/blob/main/papers/05-who-else-publishes-lbm.md) |
+| How is a system graded against the conditions? | [`aevov/universal-brain-model`](https://github.com/aevov/universal-brain-model) — worked grades for Meta's *Universal Brain Model* and Dcode.AI's *Large Brain Model* |
+| Which generation of the ecosystem carried which rung? | [`wakanda-tech-3.0`](https://github.com/aevov/wakanda-tech-3.0) · [`wakanda-tech-4.0`](https://github.com/aevov/wakanda-tech-4.0) · [`wakanda-tech-5.0`](https://github.com/aevov/wakanda-tech-5.0) |
+
+Two dates are kept apart throughout, in this repository and in the ones linked above: the date a record states
+the work was ready, and the earliest date a third party can verify it. The October 2024 Medium items at
+[`medium.com/@wpwakanda`](https://medium.com/@wpwakanda) — six of them, on 8 and 10 October 2024 — date the mesh
+and the verifiable-computation intent; they do not date the condition set, whose vocabulary first appears in
+public in 2026. That bound is documented in
+[`delineations/05`](https://github.com/aevov/physics-of-intelligence/blob/main/delineations/05-october-2024-public-intent-record.md).
+The same separation applies to the stage theories: the stated readiness of Quantum Mirror Theory is October 2023,
+and the earliest external date attached to it is 28 January 2026.
+
+---
+
 *Manifested by Supernova (✦ Baba) // Coherent Reality Management*
