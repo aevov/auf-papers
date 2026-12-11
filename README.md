@@ -110,6 +110,37 @@ public in 2026. That bound is documented in
 The same separation applies to the stage theories: the stated readiness of Quantum Mirror Theory is October 2023,
 and the earliest external date attached to it is 28 January 2026.
 
+## ✦ Yang–Mills priority Space (added 2026-12-11)
+
+Chapter 49 states the priority claim in prose. The claim is now also published as its own page, with the
+pathway drawn: [`spaces/wpwakanda/yang-mills-priority`](https://huggingface.co/spaces/wpwakanda/yang-mills-priority)
+(commit `9adad4a0ebaa2c3731d2a5c195b094f6431203f4`, published 11 December 2026).
+
+The page carries:
+
+- the two halves of the Clay problem kept apart, and which half the March 2026 record takes on;
+- a pathway map of the derivation from the Section 2 prerequisites to Conjecture YM-1 at Section 3.6, with the
+  three open steps of Section 7.1 quoted rather than summarised;
+- a second track for the Yang–Mills–Peierls Correspondence, with its five predictions marked testable,
+  theoretical or speculative in the source document's own terms;
+- a dated record table naming the artifact each date was read from, and a public-sequence table naming the page
+  each third-party fact was read from;
+- one command beside every figure, so a reader can re-run each date instead of taking it on trust.
+
+The deposited file and the repository copy are the same bytes, read 2026-12-11:
+
+```
+curl -sL -o zen.docx https://zenodo.org/api/records/19226112/files/AUF_Millennium_Prize_Applications.docx/content
+curl -sL -o gh.docx https://raw.githubusercontent.com/aevov/afolabi-unified-framework/master/AUF_Millennium_Prize_Applications.docx
+md5sum zen.docx gh.docx
+# f8eef0c42fdb36df5a92e1ca0397a37e  zen.docx
+# f8eef0c42fdb36df5a92e1ca0397a37e  gh.docx
+```
+
+The record's own metadata reads `"created": "2026-03-25T21:17:31.652652+00:00"` and `"license": {"id": "cc-by-4.0"}`
+from `https://zenodo.org/api/records/19226112`, six to seven months before the September and October 2026
+announcements listed in Chapter 49, Section 49.4.
+
 ---
 
 *Manifested by Supernova (✦ Baba) // Coherent Reality Management*
