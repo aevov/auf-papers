@@ -143,4 +143,34 @@ announcements listed in Chapter 49, Section 49.4.
 
 ---
 
+## ✦ Paper library Space (added 2026-12-12)
+
+The same 98 files are published as a reading site:
+[`spaces/wpwakanda/auf-library`](https://huggingface.co/spaces/wpwakanda/auf-library), commit
+`b6b8751ac4df6cd757382824296228bf0a2d473b`, built 12 December 2026 from the manifest in
+[`datasets/wpwakanda/aevov-papers`](https://huggingface.co/datasets/wpwakanda/aevov-papers).
+
+The 98 are 42 documents from this bundle, 51 chapters of Volume II in order, and 5 standalone papers. Each
+has a reading page with its canonical file and its SHA-256 beside the text, and the page prints the dataset
+path and the source-commit path as two separate rows, because they differ: the dataset carries the bundle
+under `auf-2026-10-12/` and this repository carries it under `papers-2026-10-12/`.
+
+[The library's provenance page](https://wpwakanda-auf-library.static.hf.space/about.html) states the census
+that produced the corpus — 118 candidates, 93 included, 14 held, 11 flagged for review, of which 5 flagged
+documents are published unchanged and named — and prints the command that fetches every file and compares its
+digest and byte count against the manifest. Read short form:
+
+```bash
+curl -sL "https://wpwakanda-auf-library.static.hf.space/search/index.json" -o index.json
+curl -sL "https://huggingface.co/datasets/wpwakanda/aevov-papers/resolve/main/manifest.csv" -o manifest.csv
+python3 -c "import csv,json; ix={d['canonical'] for d in json.load(open('index.json'))}; rows=list(csv.DictReader(open('manifest.csv'))); print('manifest rows', len(rows), '| library entries', len(ix), '| not indexed', len({r['path'] for r in rows} - ix))"
+# manifest rows 98 | library entries 98 | not indexed 0
+```
+
+The full command, which also re-reads each file's bytes from the repository, is on that page. Digests are
+graded there against the repository's raw bytes rather than a served page, because the Space host adds 558
+bytes of its own script to every HTML page it serves.
+
+---
+
 *Manifested by Supernova (✦ Baba) // Coherent Reality Management*
