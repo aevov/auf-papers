@@ -146,8 +146,8 @@ announcements listed in Chapter 49, Section 49.4.
 ## ✦ Paper library Space (added 2026-12-12)
 
 The same 98 files are published as a reading site:
-[`spaces/wpwakanda/auf-library`](https://huggingface.co/spaces/wpwakanda/auf-library), commit
-`b6b8751ac4df6cd757382824296228bf0a2d473b`, built 12 December 2026 from the manifest in
+[`spaces/wpwakanda/auf-library`](https://huggingface.co/spaces/wpwakanda/auf-library), tip
+`cd9dea67be4773d87be36f295b5c55d7fe1d9388` (2026-12-12), built from the manifest in
 [`datasets/wpwakanda/aevov-papers`](https://huggingface.co/datasets/wpwakanda/aevov-papers).
 
 The 98 are 42 documents from this bundle, 51 chapters of Volume II in order, and 5 standalone papers. Each
@@ -168,8 +168,24 @@ python3 -c "import csv,json; ix={d['canonical'] for d in json.load(open('index.j
 ```
 
 The full command, which also re-reads each file's bytes from the repository, is on that page. Digests are
-graded there against the repository's raw bytes rather than a served page, because the Space host adds 558
-bytes of its own script to every HTML page it serves.
+graded there against the repository's raw bytes rather than a served page, because the Space host writes into
+every HTML page it serves: a script immediately after the opening head tag, and on a page that carries no
+`og:title` of its own, social-meta tags before that tag closes. Measured across the 152 served HTML files on
+12 December 2026: 101 bytes on each of the 101 pages this build writes, and 101 plus 457 bytes on each of the
+51 Volume II chapter copies, which predate the meta tags. Non-HTML files — the PDFs, `library.css`,
+`search.js`, `sitemap.xml` — serve byte for byte. One path is not the file it names: `/robots.txt` is answered
+by the host, so the published copy's `Sitemap:` line is readable only at the raw endpoint.
+
+## ✦ Criterion cards on the same corpus (added 2026-12-12)
+
+The physics claims in these papers are graded against the condition set in
+[`aevov/physics-of-intelligence`](https://github.com/aevov/physics-of-intelligence) and stated as a test a
+reader can run on [`spaces/wpwakanda/isomorphic-computing`](https://huggingface.co/spaces/wpwakanda/isomorphic-computing):
+one card separates the three uses of *isomorphic* (the D-1 substrate map, the SEC-2 fixed point, the SEC-4
+execution site), the other states the conjunction of D-1 and D-2 that a lattice-computing claim has to satisfy
+and the four artefacts it has to produce. Both cite this corpus by document for the base-20 qudit geometry, the
+base-20 resonance mechanics, and the information cost of a non-structure-preserving map, and both carry the
+source file and line for the conditions they name, read on 12 December 2026.
 
 ---
 
