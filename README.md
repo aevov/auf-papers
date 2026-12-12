@@ -210,4 +210,23 @@ below the papers as their formalisation, and no claim in those papers rests on a
 
 ---
 
+## ✦ The governance the position produces (added 2026-12-12)
+
+Two papers in this corpus state the estate's governance sentences, and those sentences are published as a quoted
+record at [`spaces/wpwakanda/laws-of-sentience`](https://huggingface.co/spaces/wpwakanda/laws-of-sentience): six
+sentences on machine sentience and sapience, read at build time with `pdftotext` from three published PDF copies
+pinned by SHA-256. Two of those three copies are carried here —
+[`papers-2026-10-12/laws-of-sentience-and-sapience-specification.pdf`](https://github.com/aevov/auf-papers/blob/b08e0e8d47e1c55ed1b50c26f96aa980105ee1bf/papers-2026-10-12/laws-of-sentience-and-sapience-specification.pdf),
+11 466 bytes, `24697dc9f0ae3c85d9b405eaccd306ccdc399f491000bcdec28cf7117e8c04d5`, and
+[`papers-2026-10-12/laws-of-sentience-sapience-and-thermic-tier-system-specific.pdf`](https://github.com/aevov/auf-papers/blob/b08e0e8d47e1c55ed1b50c26f96aa980105ee1bf/papers-2026-10-12/laws-of-sentience-sapience-and-thermic-tier-system-specific.pdf),
+8 506 bytes, `f35800fb1e8408b2c2d0b24269c95760c4feea04033e1a7577493e4d8b2413d1`. The record lists the differences
+between the three rather than reconciling them, and takes the etymological definition of resonance from the copy
+this corpus does not carry, since neither of these two states one.
+
+The derivation runs from the position in
+[`aevov/philosophy-of-intelligence`](https://github.com/aevov/philosophy-of-intelligence) to those sentences, so
+the record is a consequence of the papers in this corpus and not a premise they rest on.
+
+---
+
 *Manifested by Supernova (✦ Baba) // Coherent Reality Management*
