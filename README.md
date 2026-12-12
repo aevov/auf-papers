@@ -189,4 +189,25 @@ source file and line for the conditions they name, read on 12 December 2026.
 
 ---
 
+## ✦ The position the condition set formalises (added 2026-12-12)
+
+The physics claims in these papers state a position before they state a test. That position is published as
+seven papers in [`aevov/philosophy-of-intelligence`](https://github.com/aevov/philosophy-of-intelligence),
+rendered as twelve pages at
+[`spaces/wpwakanda/philosophy-of-intelligence`](https://huggingface.co/spaces/wpwakanda/philosophy-of-intelligence),
+and mirrored with a per-file digest table at
+[`datasets/wpwakanda/philosophy-of-intelligence-papers`](https://huggingface.co/datasets/wpwakanda/philosophy-of-intelligence-papers).
+Its lineage record names Ifá cosmology as the root of the position, with its corpus and its practitioners named;
+the condition set in [`aevov/physics-of-intelligence`](https://github.com/aevov/physics-of-intelligence) sits
+below the papers as their formalisation, and no claim in those papers rests on a result published there.
+
+| Read | Where |
+|---|---|
+| The position, stated once | [`aevov/philosophy-of-intelligence` §2](https://github.com/aevov/philosophy-of-intelligence#2-the-position-stated-once) |
+| The seven papers, each labelled argued rather than measured | [§4](https://github.com/aevov/philosophy-of-intelligence#4-the-seven-papers) |
+| The direction of derivation, and the clause that grades it | [§3](https://github.com/aevov/philosophy-of-intelligence#3-direction-of-derivation), [`gate/clauses.sh`](https://github.com/aevov/philosophy-of-intelligence/blob/main/gate/clauses.sh) |
+| What the estate claims and what it attributes | [`ATTRIBUTION.md`](https://github.com/aevov/philosophy-of-intelligence/blob/main/ATTRIBUTION.md), [`PRIOR_ART.md`](https://github.com/aevov/philosophy-of-intelligence/blob/main/PRIOR_ART.md) |
+
+---
+
 *Manifested by Supernova (✦ Baba) // Coherent Reality Management*
