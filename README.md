@@ -229,4 +229,34 @@ the record is a consequence of the papers in this corpus and not a premise they 
 
 ---
 
+## ✦ Substrate-class record for the brain-model names (added 2026-12-12)
+
+The rung placement paper 50 states is published as a record of its own:
+[`spaces/wpwakanda/large-brain-model`](https://huggingface.co/spaces/wpwakanda/large-brain-model), tip
+`0af38f96395e79c5ca1bec5084f07e37537ed619` (2026-12-12). Five pages: the substrate class each of the two names
+denotes and the rung table, the technical context, the cognition and psychological-wellbeing conditions, the scan
+of every rung for signal-acquisition terms, and the file-by-file source list.
+
+Paper 50 is one of the twelve files that build reads. It carries
+[`50_lattice_cascade_dimensional_mapping.html`](https://github.com/aevov/auf-papers/blob/c4eeec834ea4b59a8e765cac9801ded50d51d1b2/50_lattice_cascade_dimensional_mapping.html),
+8,112 bytes, `f623ccff821b70c129f158510372c004ee33c5c771369bf8258420ab7387a6a9`, and names line 107 — the
+sentence that assigns the rungs to waves, `Wave 1 → S₁ (R = 0.0)` through `Wave 7` — as the route it quotes. The
+pinned commit is `c4eeec834ea4b59a8e765cac9801ded50d51d1b2`, which is this repository's tip, so the printed route
+cannot follow a later edit of the file it describes.
+
+The placement belongs to the estate's definitions, not to a vendor's description: the record states which rung a
+system named for a brain model sits on and leaves the class of that system open to be graded against the
+conditions in [`aevov/physics-of-intelligence`](https://github.com/aevov/physics-of-intelligence). Read short
+form, comparing the digest that page prints against this repository's raw bytes:
+
+```bash
+curl -sL "https://wpwakanda-large-brain-model.static.hf.space/sources.html" -o /tmp/ubm-sources.html
+curl -sL "https://raw.githubusercontent.com/aevov/auf-papers/master/50_lattice_cascade_dimensional_mapping.html" -o /tmp/p50.html
+sha256sum /tmp/p50.html | cut -c1-16
+grep -o 'f623[0-9a-f]\{12\}' /tmp/ubm-sources.html | head -1
+# both lines print the same 16 characters when the record and the repository agree
+```
+
+---
+
 *Manifested by Supernova (✦ Baba) // Coherent Reality Management*
