@@ -314,4 +314,58 @@ pdftotext -layout /tmp/csr.pdf - | grep -c "8,324"   # 1, counted from that PDF'
 
 ---
 
+## ✦ The eight root documents, and the record that specifies the language archive (added 2026-12-13)
+
+Eight PDF documents are committed at this repository's root. Before this section, no register in the
+repository named any of them with its digest: six of the eight appear nowhere in this README, and the
+two that do — [`LBM_Definition_Declaration.pdf`](LBM_Definition_Declaration.pdf) at the Q-LBM section
+above and [`Cultural_Structural_Resonance.pdf`](Cultural_Structural_Resonance.pdf) at the settlement
+credential section — appear inside sections about another subject. `index.html` names none of the eight
+(`grep -c` against each filename: 0 for all eight, on the 10,820-byte file).
+
+[`ROOT-PDF-MANIFEST.md`](ROOT-PDF-MANIFEST.md) is now that register: one row per root document with its
+byte count, SHA-256, the title as printed on the file's first page, its page count, the commit that
+added it, and the number of lines carrying a superseded author-name form. Scope is stated there and
+here, because the repository already carries a manifest:
+[`papers-2026-10-12/PAPER-MANIFEST.md`](papers-2026-10-12/PAPER-MANIFEST.md) covers the 58-document
+bundle inside `papers-2026-10-12/` and gains no root rows, so the two registers together index the
+eight root PDFs and the 57 published bundle PDFs, with the one superseded bundle document recorded
+there but not published.
+
+Read the register against the tree:
+
+```bash
+cd auf-papers
+for f in *.pdf; do printf "%s  %s\n" "$(sha256sum "$f" | cut -c1-16)" "$f"; done
+# eight lines; each prefix equals the first 16 characters of that file's sha256 row
+# in ROOT-PDF-MANIFEST.md, and the served bytes match them at the raw routes that file lists
+```
+
+Seven of the eight root files print a superseded variant of the author's legal name in their text
+layer. The owner's canonical legal-author name is Babatope Afolabi (ORCID 0009-0002-9146-2587), ruled
+2026-11-19. The files are sealed: editing a digest-pinned PDF changes the digest both this repository's
+register and [`aevov/aevcoin`](https://github.com/aevov/aevcoin) publish, so the handling is the dated
+erratum rather than a rewrite — row E1 of
+[`ERRATA.md`](https://github.com/aevov/cultural-structural-resonance/blob/64fd171d522899d8edc9e2d92123d541491d2d87/ERRATA.md#e1-author-name-form-2026-12-13)
+in the language record, which counts each affected public surface, plus the corrected HTML renderings
+in the paper library Space. `NonEntity_Consciousness_Afolabi.pdf` prints "Afolabi, Babatope" and needs
+no note.
+
+The root document that now carries a designated record of its own is
+[`Cultural_Structural_Resonance.pdf`](Cultural_Structural_Resonance.pdf) — 214,991 bytes,
+`1c722f33965b08e5…`, added at `bdaa4c5` on 2026-06-04, which is the copy the settlement credential
+above reads its language figures from. The paper states the framework; the format it names is specified
+at [`aevov/cultural-structural-resonance`](https://github.com/aevov/cultural-structural-resonance), tip
+`64fd171d522899d8edc9e2d92123d541491d2d87` (2026-12-13). That record publishes the three estate meanings
+of the extension `.aevGR` and designates one of them, the eight sections of a language seed with a
+status per section (six Specified, two Theoretical), the six dimensions on which languages differ as
+computational epistemology, the nine ACL variant codes, the five priority tiers with the intervals and
+seed counts stated in this repository's paper, a 14-row claim register separating the claims that have
+an implementation path from the claims that do not, and six dated errata. It publishes no consensus
+mechanism, no coordinate assignment, no routing layer and no addressing table: the boundary is stated
+in section 3 of that record's
+[`LICENSE`](https://github.com/aevov/cultural-structural-resonance/blob/64fd171d522899d8edc9e2d92123d541491d2d87/LICENSE).
+
+---
+
 *Manifested by Supernova (✦ Baba) // Coherent Reality Management*
