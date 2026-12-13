@@ -114,7 +114,9 @@ and the earliest external date attached to it is 28 January 2026.
 
 Chapter 49 states the priority claim in prose. The claim is now also published as its own page, with the
 pathway drawn: [`spaces/wpwakanda/yang-mills-priority`](https://huggingface.co/spaces/wpwakanda/yang-mills-priority)
-(commit `9adad4a0ebaa2c3731d2a5c195b094f6431203f4`, published 11 December 2026).
+(first published at commit `9adad4a0ebaa2c3731d2a5c195b094f6431203f4` on 2026-12-11T23:32:19Z; tip
+`51b2a49167d738281c056205248f96f39e686aee` read 2026-12-13T03:56Z, nine rebuilds later — eight estate cross-link
+runs and one naming the condition set the position record formalises).
 
 The page carries:
 
@@ -147,8 +149,11 @@ announcements listed in Chapter 49, Section 49.4.
 
 The same 98 files are published as a reading site:
 [`spaces/wpwakanda/auf-library`](https://huggingface.co/spaces/wpwakanda/auf-library), tip
-`cd9dea67be4773d87be36f295b5c55d7fe1d9388` (2026-12-12), built from the manifest in
-[`datasets/wpwakanda/aevov-papers`](https://huggingface.co/datasets/wpwakanda/aevov-papers).
+`e3415c3aac30b43208d989883114179a46d6ca82` (read 2026-12-13T03:56Z), built from the manifest in
+[`datasets/wpwakanda/aevov-papers`](https://huggingface.co/datasets/wpwakanda/aevov-papers). The tip first recorded
+in this section was `cd9dea67be4773d87be36f295b5c55d7fe1d9388` on 2026-12-12T02:14:58Z; fourteen rebuilds followed
+it, the last on 2026-12-13T03:20:29Z registering the language record indexed further down, and the 98-file count
+with the verifier output beneath it is read against the current tip.
 
 The 98 are 42 documents from this bundle, 51 chapters of Volume II in order, and 5 standalone papers. Each
 has a reading page with its canonical file and its SHA-256 beside the text, and the page prints the dataset
@@ -233,7 +238,10 @@ the record is a consequence of the papers in this corpus and not a premise they 
 
 The rung placement paper 50 states is published as a record of its own:
 [`spaces/wpwakanda/large-brain-model`](https://huggingface.co/spaces/wpwakanda/large-brain-model), tip
-`0af38f96395e79c5ca1bec5084f07e37537ed619` (2026-12-12). Five pages: the substrate class each of the two names
+`e1baa5e32f7abcb3869195938c26c43d615b94ea` (read 2026-12-13T03:56Z). It was published at tip
+`0af38f96395e79c5ca1bec5084f07e37537ed619` on 2026-12-12T19:15:30Z and rebuilt twice after that — once for the card
+text, once to name the designated credential record in the navigation and every page footer — and the five pages
+below are unchanged by both. Five pages: the substrate class each of the two names
 denotes and the rung table, the technical context, the cognition and psychological-wellbeing conditions, the scan
 of every rung for signal-acquisition terms, and the file-by-file source list.
 
