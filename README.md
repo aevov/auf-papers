@@ -250,7 +250,8 @@ Paper 50 is one of the twelve files that build reads. It carries
 8,112 bytes, `f623ccff821b70c129f158510372c004ee33c5c771369bf8258420ab7387a6a9`, and names line 107 — the
 sentence that assigns the rungs to waves, `Wave 1 → S₁ (R = 0.0)` through `Wave 7` — as the route it quotes. The
 pinned commit is `c4eeec834ea4b59a8e765cac9801ded50d51d1b2`, which was this repository's tip when that route was
-written. The tip read at 2026-12-13T03:52Z is `22d7fa5318ecbf667683ada2ef0652a5955b5262`, three commits later, and
+written on 2026-12-12T19:41:07Z. The tip read at 2026-12-13T03:52Z is `22d7fa5318ecbf667683ada2ef0652a5955b5262`,
+three commits later, and
 the route above stays on the pin, so it cannot follow a later edit of the file it describes.
 
 The placement belongs to the estate's definitions, not to a vendor's description: the record states which rung a
