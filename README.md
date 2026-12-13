@@ -241,8 +241,9 @@ Paper 50 is one of the twelve files that build reads. It carries
 [`50_lattice_cascade_dimensional_mapping.html`](https://github.com/aevov/auf-papers/blob/c4eeec834ea4b59a8e765cac9801ded50d51d1b2/50_lattice_cascade_dimensional_mapping.html),
 8,112 bytes, `f623ccff821b70c129f158510372c004ee33c5c771369bf8258420ab7387a6a9`, and names line 107 — the
 sentence that assigns the rungs to waves, `Wave 1 → S₁ (R = 0.0)` through `Wave 7` — as the route it quotes. The
-pinned commit is `c4eeec834ea4b59a8e765cac9801ded50d51d1b2`, which is this repository's tip, so the printed route
-cannot follow a later edit of the file it describes.
+pinned commit is `c4eeec834ea4b59a8e765cac9801ded50d51d1b2`, which was this repository's tip when that route was
+written. The tip read at 2026-12-13T03:52Z is `22d7fa5318ecbf667683ada2ef0652a5955b5262`, three commits later, and
+the route above stays on the pin, so it cannot follow a later edit of the file it describes.
 
 The placement belongs to the estate's definitions, not to a vendor's description: the record states which rung a
 system named for a brain model sits on and leaves the class of that system open to be graded against the
@@ -267,9 +268,9 @@ defines Coherence Reputation at line 99 as “a quantification of an individual�
 global resonance”, and line 102 states that it “is non-transferable; it is a property of the observer’s
 phase-signature”. A transferable settlement credential for that contribution is designated in records of its own
 rather than written into that chapter: [`aevov/aevcoin`](https://github.com/aevov/aevcoin), tip
-`b92659903ad45ac8970afb9da376ca416bd764c7`, which carries the paper, the constants and the instrument, and
-[`spaces/wpwakanda/aevcoin`](https://huggingface.co/spaces/wpwakanda/aevcoin), tip
-`e830633a5bf06686f8ab68352e028b8b9c4f0467` (read 2026-12-13T00:31Z), which renders five pages from it: the identity
+`f8f7697b9e4ec42f4a524c841fd48c866f3de897` (read 2026-12-13T03:52Z), which carries the paper, the constants and the
+instrument, and [`spaces/wpwakanda/aevcoin`](https://huggingface.co/spaces/wpwakanda/aevcoin), tip
+`2fcd974b5d7948b5ad35bd964d2775245f5cbefe` (read 2026-12-13T03:52Z), which renders five pages from it: the identity
 with its 13 designated properties and 8 status claims, the emission schedule, the framework and Bitcoin relation,
 the four superseded identities with their dated floors, and the file-by-file source list. Designated 2026-12-12,
 version 1.0, under CC BY 4.0.
@@ -285,27 +286,35 @@ version 1.0, under CC BY 4.0.
 | Superseded identities | WEB4-2025-12-02, REWARDS-2025-11-20, AUF-ECOLOGY, DRAFT-AVC |
 | Digests published | 12 paths, bytes and SHA-256 for each |
 
-Two of those twelve files carry this repository into the derivation, and both name it.
-[`src/facts.json`](https://github.com/aevov/aevcoin/blob/b92659903ad45ac8970afb9da376ca416bd764c7/src/facts.json),
-19,879 bytes, `0233e01b55c6e3b15e29609a68ae2d2fab9aae9a97a8e4fa108a0b55bc72b926`, holds a `csr` block whose numbers
+Two of those twelve files carry this repository into the derivation, and both name it. Both routes below are pinned
+to the commit named in the paragraph above, so the bytes a reader downloads are the bytes these figures describe.
+[`src/facts.json`](https://github.com/aevov/aevcoin/blob/f8f7697b9e4ec42f4a524c841fd48c866f3de897/src/facts.json),
+20,273 bytes, `4d7a09d4e2ebdcc9648ce8fc2e3d486184a095475b68210f5737200697bbfd97`, holds a `csr` block whose numbers
 are read from [`Cultural_Structural_Resonance.pdf`](https://github.com/aevov/auf-papers/blob/b6baa9c01cdee36de771fba1bf73883f5f4b50c7/Cultural_Structural_Resonance.pdf),
 214,991 bytes, `1c722f33965b08e5b767821a1f3275274f2b9f39b5531b5e156e8ad8ea17edad`, uploaded here at `bdaa4c5`:
 8,324 documented languages, 7,000 in active use, 2,500 classified as endangered, five priority tiers, and 150
-Tier-1 `.aevGR` seeds, with the anchor stated as that document's section 4 tier table.
-[`paper/aevcoin-waterchain.md`](https://github.com/aevov/aevcoin/blob/b92659903ad45ac8970afb9da376ca416bd764c7/paper/aevcoin-waterchain.md),
-32,177 bytes, `d579f321dca8dc24c0a189079667c266ec5020d8e18d5d0695f9de85ec619cbe`, gives its section 10 to the
-relation (line 322) and cites that same document route, so its claim about the language archive is checkable against
-the bytes this repository serves rather than against a paraphrase.
+Tier-1 `.aevGR` seeds, with the anchor stated as that document's section 4 tier table. That block also carries the
+language record's own pin, commit `64fd171d522899d8edc9e2d92123d541491d2d87` read 2026-12-13T01:57Z, and its counts
+of that record: 9 files, 8 sections, 6 specified and 2 theoretical.
+[`paper/aevcoin-waterchain.md`](https://github.com/aevov/aevcoin/blob/f8f7697b9e4ec42f4a524c841fd48c866f3de897/paper/aevcoin-waterchain.md),
+33,973 bytes, `b75d92f509259c24368fbb8398df1750b1fae9336ad01757ae45203eb7d4ecea`, gives its section 10 to the
+relation (line 328) and cites that same document route, so its claim about the language archive is checkable against
+the bytes this repository serves rather than against a paraphrase. Before this correction those two routes were
+pinned at `b92659903ad45ac8970afb9da376ca416bd764c7` (dated 2026-12-12T22:37:45Z), where `src/facts.json` was 19,879
+bytes `0233e01b55c6e3b15e29609a68ae2d2fab9aae9a97a8e4fa108a0b55bc72b926` and the paper was 32,177 bytes
+`d579f321dca8dc24c0a189079667c266ec5020d8e18d5d0695f9de85ec619cbe`. The earlier figures are stated rather than dropped
+because two other estate records cite that commit, and a reader who follows one of those routes needs its bytes
+named somewhere.
 
 The direction runs from this corpus to the credential, and the credential returns no figure to it: no cap, rate,
 constant or tier in the papers above is taken from
-[`aevov/aevcoin`](https://github.com/aevov/aevcoin). Read short form, the digests first and then the two counts the
-credential publishes from this repository's document:
+[`aevov/aevcoin`](https://github.com/aevov/aevcoin). Read short form, the two digests first and then the `csr` block
+the credential publishes from this repository's document:
 
 ```bash
-curl -sL "https://raw.githubusercontent.com/aevov/aevcoin/b92659903ad45ac8970afb9da376ca416bd764c7/src/facts.json" -o /tmp/aev-facts.json
+curl -sL "https://raw.githubusercontent.com/aevov/aevcoin/f8f7697b9e4ec42f4a524c841fd48c866f3de897/src/facts.json" -o /tmp/aev-facts.json
 curl -sL "https://raw.githubusercontent.com/aevov/auf-papers/master/Cultural_Structural_Resonance.pdf" -o /tmp/csr.pdf
-sha256sum /tmp/aev-facts.json | cut -c1-16   # 0233e01b55c6e3b1, the constants digest that record's Space prints
+sha256sum /tmp/aev-facts.json | cut -c1-16   # 4d7a09d4e2ebdcc9, the constants digest that record's Space prints
 sha256sum /tmp/csr.pdf | cut -c1-16          # 1c722f33965b08e5, the copy registered here
 python3 -c "import json; print(json.load(open('/tmp/aev-facts.json'))['csr'])"
 pdftotext -layout /tmp/csr.pdf - | grep -c "8,324"   # 1, counted from that PDF's abstract
