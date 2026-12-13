@@ -259,4 +259,59 @@ grep -o 'f623[0-9a-f]\{12\}' /tmp/ubm-sources.html | head -1
 
 ---
 
+## ✦ Settlement credential for the coherence quantity (added 2026-12-13)
+
+This corpus states coherence as the quantity that carries value.
+[`16_resonant_economy.html`](https://github.com/aevov/auf-papers/blob/b6baa9c01cdee36de771fba1bf73883f5f4b50c7/16_resonant_economy.html)
+defines Coherence Reputation at line 99 as “a quantification of an individual’s or collective’s contribution to the
+global resonance”, and line 102 states that it “is non-transferable; it is a property of the observer’s
+phase-signature”. A transferable settlement credential for that contribution is designated in records of its own
+rather than written into that chapter: [`aevov/aevcoin`](https://github.com/aevov/aevcoin), tip
+`b92659903ad45ac8970afb9da376ca416bd764c7`, which carries the paper, the constants and the instrument, and
+[`spaces/wpwakanda/aevcoin`](https://huggingface.co/spaces/wpwakanda/aevcoin), tip
+`e830633a5bf06686f8ab68352e028b8b9c4f0467` (read 2026-12-13T00:31Z), which renders five pages from it: the identity
+with its 13 designated properties and 8 status claims, the emission schedule, the framework and Bitcoin relation,
+the four superseded identities with their dated floors, and the file-by-file source list. Designated 2026-12-12,
+version 1.0, under CC BY 4.0.
+
+| Figure | As that record derives it |
+|---|---|
+| Supply ceiling | 21,000,000 AEV at 6 decimals |
+| Block interval | 6 seconds |
+| Epoch | 100,800 blocks, one week |
+| Halving | every 210 epochs |
+| First epoch pool | 50,000 AEV |
+| Consensus statement | Proof-of-Coherence |
+| Superseded identities | WEB4-2025-12-02, REWARDS-2025-11-20, AUF-ECOLOGY, DRAFT-AVC |
+| Digests published | 12 paths, bytes and SHA-256 for each |
+
+Two of those twelve files carry this repository into the derivation, and both name it.
+[`src/facts.json`](https://github.com/aevov/aevcoin/blob/b92659903ad45ac8970afb9da376ca416bd764c7/src/facts.json),
+19,879 bytes, `0233e01b55c6e3b15e29609a68ae2d2fab9aae9a97a8e4fa108a0b55bc72b926`, holds a `csr` block whose numbers
+are read from [`Cultural_Structural_Resonance.pdf`](https://github.com/aevov/auf-papers/blob/b6baa9c01cdee36de771fba1bf73883f5f4b50c7/Cultural_Structural_Resonance.pdf),
+214,991 bytes, `1c722f33965b08e5b767821a1f3275274f2b9f39b5531b5e156e8ad8ea17edad`, uploaded here at `bdaa4c5`:
+8,324 documented languages, 7,000 in active use, 2,500 classified as endangered, five priority tiers, and 150
+Tier-1 `.aevGR` seeds, with the anchor stated as that document's section 4 tier table.
+[`paper/aevcoin-waterchain.md`](https://github.com/aevov/aevcoin/blob/b92659903ad45ac8970afb9da376ca416bd764c7/paper/aevcoin-waterchain.md),
+32,177 bytes, `d579f321dca8dc24c0a189079667c266ec5020d8e18d5d0695f9de85ec619cbe`, gives its section 10 to the
+relation (line 322) and cites that same document route, so its claim about the language archive is checkable against
+the bytes this repository serves rather than against a paraphrase.
+
+The direction runs from this corpus to the credential, and the credential returns no figure to it: no cap, rate,
+constant or tier in the papers above is taken from
+[`aevov/aevcoin`](https://github.com/aevov/aevcoin). Read short form, the digests first and then the two counts the
+credential publishes from this repository's document:
+
+```bash
+curl -sL "https://raw.githubusercontent.com/aevov/aevcoin/b92659903ad45ac8970afb9da376ca416bd764c7/src/facts.json" -o /tmp/aev-facts.json
+curl -sL "https://raw.githubusercontent.com/aevov/auf-papers/master/Cultural_Structural_Resonance.pdf" -o /tmp/csr.pdf
+sha256sum /tmp/aev-facts.json | cut -c1-16   # 0233e01b55c6e3b1, the constants digest that record's Space prints
+sha256sum /tmp/csr.pdf | cut -c1-16          # 1c722f33965b08e5, the copy registered here
+python3 -c "import json; print(json.load(open('/tmp/aev-facts.json'))['csr'])"
+pdftotext -layout /tmp/csr.pdf - | grep -c "8,324"   # 1, counted from that PDF's abstract
+# the digest lines match the values printed above when both repositories serve what they state
+```
+
+---
+
 *Manifested by Supernova (✦ Baba) // Coherent Reality Management*
