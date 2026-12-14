@@ -103,7 +103,8 @@ figures the raw route served at that read — rendered at
 2026-12-14T16:16Z stamp. That record's
 [`README.md`](https://github.com/aevov/opensi/blob/eae45ce2b75a46f43a33ccff64ab970f6dd1e1d0/README.md) quotes
 those two rows of the register above for the sense of *SI* the designation uses, routes both at `d85bfab`
-(`d85bfab5edd513d5f0385f3b832be34a1ae3e5fe`), this repository's tip at that read, and
+(`d85bfab5edd513d5f0385f3b832be34a1ae3e5fe`), whose figures the bundle carries
+unchanged on its published branch, and
 prints for them 173,298 bytes with `7a99fe0a2f4c07078a1349320335f03d7ef6f28560c0437978412f12d58b8540` and
 679,941 bytes with
 `47cb7ba790351a1abb244a0de0b08b53510c7a13c825cea5af964a3f6157f694`: the figures those two rows carry here, so a
