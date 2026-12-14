@@ -91,8 +91,11 @@ addressing table. See section 3 of that record's
 
 The substrate class that two of the documents registered above define — `Embodied_Thermodynamic_Organism.pdf`
 and `LBM_Definition_Declaration.pdf` — now carries a designation of its own:
-[`aevov/opensi`](https://github.com/aevov/opensi), tip
-`ec442ce2111a04d607ee997af6a224718d6d098e` (read 2026-12-14T08:24Z), whose text is
+[`aevov/opensi`](https://github.com/aevov/opensi), read at commit
+`ec442ce2111a04d607ee997af6a224718d6d098e` on 2026-12-14T08:24Z. That commit was the record's tip at the stamp;
+the record has since gained two commits and its tip reads
+`69dc80db0cd332120df2de28b44ccd725f7ae02e` at 2026-12-14T09:54Z, and the designation text is unchanged between
+them. The text cited here is
 [`DESIGNATION.md`](https://github.com/aevov/opensi/blob/ec442ce2111a04d607ee997af6a224718d6d098e/DESIGNATION.md)
 at that commit — 3,901 bytes, `8c131ce544d0ce36a6770ad023556a11e17b3d652fba2472f3130a9f7d55f421`, the same
 figures the raw route served at that read — rendered at

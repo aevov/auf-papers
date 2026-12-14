@@ -393,7 +393,9 @@ Open SI is the estate's platform designation, published as a record of its own a
 [`spaces/wpwakanda/opensi`](https://huggingface.co/spaces/wpwakanda/opensi). The direction is stated in that
 record's
 [`DESIGNATION.md`](https://github.com/aevov/opensi/blob/ec442ce2111a04d607ee997af6a224718d6d098e/DESIGNATION.md),
-read at tip `ec442ce2111a04d607ee997af6a224718d6d098e` on 2026-12-14T08:24Z: 3,901 bytes,
+read at commit `ec442ce2111a04d607ee997af6a224718d6d098e` on 2026-12-14T08:24Z, which was that record's tip at
+the stamp and is two commits behind `69dc80db0cd332120df2de28b44ccd725f7ae02e` read 2026-12-14T09:54Z, the
+designation text being byte-identical at both: 3,901 bytes,
 `8c131ce544d0ce36a6770ad023556a11e17b3d652fba2472f3130a9f7d55f421`, the same byte count and digest the raw route
 served at that read. Its pages are served at
 [`index.html`](https://wpwakanda-opensi.static.hf.space/index.html) and
