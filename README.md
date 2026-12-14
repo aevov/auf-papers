@@ -386,4 +386,41 @@ in section 3 of that record's
 
 ---
 
+## ✦ The platform designation record (added 2026-12-14)
+
+Open SI is the estate's platform designation, published as a record of its own at
+[`github.com/aevov/opensi`](https://github.com/aevov/opensi) and rendered as a Space at
+[`spaces/wpwakanda/opensi`](https://huggingface.co/spaces/wpwakanda/opensi). The direction is stated in that
+record's
+[`DESIGNATION.md`](https://github.com/aevov/opensi/blob/ec442ce2111a04d607ee997af6a224718d6d098e/DESIGNATION.md),
+read at tip `ec442ce2111a04d607ee997af6a224718d6d098e` on 2026-12-14T08:24Z: 3,901 bytes,
+`8c131ce544d0ce36a6770ad023556a11e17b3d652fba2472f3130a9f7d55f421`, the same byte count and digest the raw route
+served at that read. Its pages are served at
+[`index.html`](https://wpwakanda-opensi.static.hf.space/index.html) and
+[`conditions.html`](https://wpwakanda-opensi.static.hf.space/conditions.html), both read HTTP 200 at the same
+stamp. The relation between that designation and this bundle runs from these papers to the record, and the
+evidence for it is dated here. The substrate claims the chapters and the root documents make sit on the class
+Open SI names, and the abbreviation the designation carries is defined in this repository: that record's
+[`README.md`](https://github.com/aevov/opensi/blob/ec442ce2111a04d607ee997af6a224718d6d098e/README.md) quotes
+section 4.3 of [`Embodied_Thermodynamic_Organism.pdf`](Embodied_Thermodynamic_Organism.pdf) and the Spatial
+Intelligence definition in [`LBM_Definition_Declaration.pdf`](LBM_Definition_Declaration.pdf), routed at
+`43f4fd5` (`43f4fd53900d81b1e529d23788ab5ae20c124cff`), which was this repository's tip at the read above, and
+prints for those two files the byte counts and digests
+[`ROOT-PDF-MANIFEST.md`](ROOT-PDF-MANIFEST.md) registers for them: 173,298 bytes
+`7a99fe0a2f4c07078a1349320335f03d7ef6f28560c0437978412f12d58b8540` and 679,941 bytes
+`47cb7ba790351a1abb244a0de0b08b53510c7a13c825cea5af964a3f6157f694`, both added at `bdaa4c5` on 2026-06-04. The
+bound the source states travels with the quotation: the first document prints "Spatial Intelligence as defined
+here is a theoretical requirement derived from the biological template and the AUF framework. No current robotic
+system implements all four layers as described.", and the designation reproduces that sentence rather than
+dropping it. Two limits travel with the relation. That record adds no claim to this corpus and takes nothing
+from it beyond the two definitions above; the papers keep their own dating and their own status labels. And the
+designation publishes a definition carrying a status on every condition row, not an enforceable exclusion over
+the words "SI" or "Open SI", so general, commercial and political use of those words by others is not contested
+there; the estate's holder register lists the other holders of the same string with the date each was read, and
+this estate holds none of the conventional domain labels for the name, routing it through the Quantum Name
+Service ([`github.com/aevov/qns-specification`](https://github.com/aevov/qns-specification)), which a
+conventional browser does not resolve without the estate's extension or native browser.
+
+---
+
 *Manifested by Supernova (✦ Baba) // Coherent Reality Management*

@@ -86,3 +86,32 @@ What the paper states and the record does not carry: the consensus mechanism, th
 assignment, the routing layer and the genesis state stay outside both, and the record publishes no
 addressing table. See section 3 of that record's
 [LICENSE](https://github.com/aevov/cultural-structural-resonance/blob/64fd171d522899d8edc9e2d92123d541491d2d87/LICENSE).
+
+## Reading the two substrate papers alongside the Open SI designation record
+
+The substrate class that two of the documents registered above define — `Embodied_Thermodynamic_Organism.pdf`
+and `LBM_Definition_Declaration.pdf` — now carries a designation of its own:
+[`aevov/opensi`](https://github.com/aevov/opensi), tip
+`ec442ce2111a04d607ee997af6a224718d6d098e` (read 2026-12-14T08:24Z), whose text is
+[`DESIGNATION.md`](https://github.com/aevov/opensi/blob/ec442ce2111a04d607ee997af6a224718d6d098e/DESIGNATION.md)
+at that commit — 3,901 bytes, `8c131ce544d0ce36a6770ad023556a11e17b3d652fba2472f3130a9f7d55f421`, the same
+figures the raw route served at that read — rendered at
+[`spaces/wpwakanda/opensi`](https://huggingface.co/spaces/wpwakanda/opensi) and served from
+[`index.html`](https://wpwakanda-opensi.static.hf.space/index.html) and
+[`conditions.html`](https://wpwakanda-opensi.static.hf.space/conditions.html), both read HTTP 200 at the same
+stamp. That record's
+[`README.md`](https://github.com/aevov/opensi/blob/ec442ce2111a04d607ee997af6a224718d6d098e/README.md) quotes
+those two rows of the register above for the sense of *SI* the designation uses, routes both at `43f4fd5`
+(`43f4fd53900d81b1e529d23788ab5ae20c124cff`), this repository's tip at that read, and
+prints for them 173,298 bytes with `7a99fe0a2f4c07078a1349320335f03d7ef6f28560c0437978412f12d58b8540` and
+679,941 bytes with
+`47cb7ba790351a1abb244a0de0b08b53510c7a13c825cea5af964a3f6157f694`: the figures those two rows carry here, so a
+reader checks the citation against the served bytes rather than against a paraphrase. The direction is one way.
+These papers sit on the class that record names, and the record takes its definition from these dated files
+rather than the reverse. Two bounds stay stated. The files are sealed, so this register gains no row here and no
+dated figure above moves for the designation's sake. And that record publishes a definition carrying a status on
+every condition row rather than an enforceable exclusion over the words "SI" or "Open SI", so general,
+commercial and political use of those words by others is not contested there; this estate holds none of the
+conventional domain labels for the name and routes it through the Quantum Name Service
+([`aevov/qns-specification`](https://github.com/aevov/qns-specification)), which a conventional browser does not
+resolve without the estate's extension or native browser.
