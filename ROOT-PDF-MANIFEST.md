@@ -92,20 +92,18 @@ addressing table. See section 3 of that record's
 The substrate class that two of the documents registered above define — `Embodied_Thermodynamic_Organism.pdf`
 and `LBM_Definition_Declaration.pdf` — now carries a designation of its own:
 [`aevov/opensi`](https://github.com/aevov/opensi), read at commit
-`ec442ce2111a04d607ee997af6a224718d6d098e` on 2026-12-14T08:24Z. That commit was the record's tip at the stamp;
-the record has since gained two commits and its tip reads
-`69dc80db0cd332120df2de28b44ccd725f7ae02e` at 2026-12-14T09:54Z, and the designation text is unchanged between
-them. The text cited here is
-[`DESIGNATION.md`](https://github.com/aevov/opensi/blob/ec442ce2111a04d607ee997af6a224718d6d098e/DESIGNATION.md)
-at that commit — 3,901 bytes, `8c131ce544d0ce36a6770ad023556a11e17b3d652fba2472f3130a9f7d55f421`, the same
+`eae45ce2b75a46f43a33ccff64ab970f6dd1e1d0` on 2026-12-14T16:16Z, which is that
+record's tip at the read. The text cited here is
+[`DESIGNATION.md`](https://github.com/aevov/opensi/blob/eae45ce2b75a46f43a33ccff64ab970f6dd1e1d0/DESIGNATION.md)
+at that commit — 8,681 bytes, `4729526054c47d4c81049bf98a242c8a1951a60fdf3ca863ce7be3954190a7d7`, the same
 figures the raw route served at that read — rendered at
 [`spaces/wpwakanda/opensi`](https://huggingface.co/spaces/wpwakanda/opensi) and served from
 [`index.html`](https://wpwakanda-opensi.static.hf.space/index.html) and
-[`conditions.html`](https://wpwakanda-opensi.static.hf.space/conditions.html), both read HTTP 200 at the same
-stamp. That record's
-[`README.md`](https://github.com/aevov/opensi/blob/ec442ce2111a04d607ee997af6a224718d6d098e/README.md) quotes
-those two rows of the register above for the sense of *SI* the designation uses, routes both at `43f4fd5`
-(`43f4fd53900d81b1e529d23788ab5ae20c124cff`), this repository's tip at that read, and
+[`conditions.html`](https://wpwakanda-opensi.static.hf.space/conditions.html), both read HTTP 200 at the
+2026-12-14T16:16Z stamp. That record's
+[`README.md`](https://github.com/aevov/opensi/blob/eae45ce2b75a46f43a33ccff64ab970f6dd1e1d0/README.md) quotes
+those two rows of the register above for the sense of *SI* the designation uses, routes both at `d85bfab`
+(`d85bfab5edd513d5f0385f3b832be34a1ae3e5fe`), this repository's tip at that read, and
 prints for them 173,298 bytes with `7a99fe0a2f4c07078a1349320335f03d7ef6f28560c0437978412f12d58b8540` and
 679,941 bytes with
 `47cb7ba790351a1abb244a0de0b08b53510c7a13c825cea5af964a3f6157f694`: the figures those two rows carry here, so a

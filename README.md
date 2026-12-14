@@ -386,42 +386,89 @@ in section 3 of that record's
 
 ---
 
-## ✦ The platform designation record (added 2026-12-14)
+## The platform designation this record sits under
 
-Open SI is the estate's platform designation, published as a record of its own at
-[`github.com/aevov/opensi`](https://github.com/aevov/opensi) and rendered as a Space at
-[`spaces/wpwakanda/opensi`](https://huggingface.co/spaces/wpwakanda/opensi). The direction is stated in that
-record's
-[`DESIGNATION.md`](https://github.com/aevov/opensi/blob/ec442ce2111a04d607ee997af6a224718d6d098e/DESIGNATION.md),
-read at commit `ec442ce2111a04d607ee997af6a224718d6d098e` on 2026-12-14T08:24Z, which was that record's tip at
-the stamp and is two commits behind `69dc80db0cd332120df2de28b44ccd725f7ae02e` read 2026-12-14T09:54Z, the
-designation text being byte-identical at both: 3,901 bytes,
-`8c131ce544d0ce36a6770ad023556a11e17b3d652fba2472f3130a9f7d55f421`, the same byte count and digest the raw route
-served at that read. Its pages are served at
-[`index.html`](https://wpwakanda-opensi.static.hf.space/index.html) and
-[`conditions.html`](https://wpwakanda-opensi.static.hf.space/conditions.html), both read HTTP 200 at the same
-stamp. The relation between that designation and this bundle runs from these papers to the record, and the
-evidence for it is dated here. The substrate claims the chapters and the root documents make sit on the class
-Open SI names, and the abbreviation the designation carries is defined in this repository: that record's
-[`README.md`](https://github.com/aevov/opensi/blob/ec442ce2111a04d607ee997af6a224718d6d098e/README.md) quotes
-section 4.3 of [`Embodied_Thermodynamic_Organism.pdf`](Embodied_Thermodynamic_Organism.pdf) and the Spatial
-Intelligence definition in [`LBM_Definition_Declaration.pdf`](LBM_Definition_Declaration.pdf), routed at
-`43f4fd5` (`43f4fd53900d81b1e529d23788ab5ae20c124cff`), which was this repository's tip at the read above, and
-prints for those two files the byte counts and digests
-[`ROOT-PDF-MANIFEST.md`](ROOT-PDF-MANIFEST.md) registers for them: 173,298 bytes
-`7a99fe0a2f4c07078a1349320335f03d7ef6f28560c0437978412f12d58b8540` and 679,941 bytes
-`47cb7ba790351a1abb244a0de0b08b53510c7a13c825cea5af964a3f6157f694`, both added at `bdaa4c5` on 2026-06-04. The
-bound the source states travels with the quotation: the first document prints "Spatial Intelligence as defined
-here is a theoretical requirement derived from the biological template and the AUF framework. No current robotic
-system implements all four layers as described.", and the designation reproduces that sentence rather than
-dropping it. Two limits travel with the relation. That record adds no claim to this corpus and takes nothing
-from it beyond the two definitions above; the papers keep their own dating and their own status labels. And the
-designation publishes a definition carrying a status on every condition row, not an enforceable exclusion over
-the words "SI" or "Open SI", so general, commercial and political use of those words by others is not contested
-there; the estate's holder register lists the other holders of the same string with the date each was read, and
-this estate holds none of the conventional domain labels for the name, routing it through the Quantum Name
-Service ([`github.com/aevov/qns-specification`](https://github.com/aevov/qns-specification)), which a
-conventional browser does not resolve without the estate's extension or native browser.
+This repository is the estate's paper bundle: the dated chapters, the root PDF register and the
+claim register that separate what has an implementation path from what does not, each stated above.
+The estate publishes that designation as a separate record,
+[`aevov/opensi`](https://github.com/aevov/opensi), rendered as a Space at
+[`wpwakanda/opensi`](https://huggingface.co/spaces/wpwakanda/opensi). Its
+[`DESIGNATION.md`](https://github.com/aevov/opensi/blob/eae45ce2b75a46f43a33ccff64ab970f6dd1e1d0/DESIGNATION.md)
+is read here at commit `eae45ce2b75a46f43a33ccff64ab970f6dd1e1d0`: 8,681 bytes, SHA-256
+`4729526054c47d4c81049bf98a242c8a1951a60fdf3ca863ce7be3954190a7d7`, which are the byte count and
+digest the raw route served at that commit on 14 December 2026. The Space's pages are read at
+[`index.html`](https://wpwakanda-opensi.static.hf.space/index.html),
+[`conditions.html`](https://wpwakanda-opensi.static.hf.space/conditions.html) and
+[`estate.html`](https://wpwakanda-opensi.static.hf.space/estate.html), each HTTP 200 on 14 December
+2026. A page suffix added to the Hub route answers HTTP 404, which is why the pages are cited on the
+static host. The beat grid on those pages is an original rhythm and colour arrangement of the
+record's own status column. No lyric, melody, recording, artist's name or likeness appears there,
+and nothing there implies that any performer or rights holder is involved with this estate.
+
+The direction runs from these papers to that record. That record's
+[`README.md`](https://github.com/aevov/opensi/blob/eae45ce2b75a46f43a33ccff64ab970f6dd1e1d0/README.md)
+reads its sense of *SI* from two files of this bundle at commit `d85bfab`:
+[`Embodied_Thermodynamic_Organism.pdf`](https://github.com/aevov/auf-papers/blob/d85bfab/Embodied_Thermodynamic_Organism.pdf)
+at 173,298 bytes, SHA-256 `7a99fe0a2f4c07078a1349320335f03d7ef6f28560c0437978412f12d58b8540`, and
+[`LBM_Definition_Declaration.pdf`](https://github.com/aevov/auf-papers/blob/d85bfab/LBM_Definition_Declaration.pdf)
+at 679,941 bytes, SHA-256 `47cb7ba790351a1abb244a0de0b08b53510c7a13c825cea5af964a3f6157f694`, both
+rows dated by the manifesting commit `bdaa4c5` (2026-06-04) they print. Those figures are the ones
+[`ROOT-PDF-MANIFEST.md`](ROOT-PDF-MANIFEST.md) registers for the same two files at that commit, they
+are what `git show d85bfab:Embodied_Thermodynamic_Organism.pdf` and `git show
+d85bfab:LBM_Definition_Declaration.pdf` reproduce from this repository's object store, and they are
+what the two routes served on 14 December 2026. The bound the papers state travels with the
+quotation and the record reproduces it rather than dropping it: "Spatial Intelligence as defined
+here is a theoretical requirement derived from the biological template and the AUF framework. No
+current robotic system implements all four layers as described." This repository states the
+substrate class; that record names it and takes its definition from these dated files, so neither
+adds a claim to the other.
+
+The relation is a naming relation and it runs one way. The bundle is where the class the designation
+names is defined, and the paragraph above routes the two files the designation quotes its sense of
+*SI* from. Open SI names the substrate class; the conditions that decide membership in it are the
+ones [`aevov/thermics`](https://github.com/aevov/thermics) states at commit
+`b5787a8498ec88ce3a0c628f148af15214a45577` in
+[`CONDITIONS.md`](https://github.com/aevov/thermics/blob/b5787a8498ec88ce3a0c628f148af15214a45577/CONDITIONS.md):
+33,232 bytes, SHA-256 `ba9b2f199aa7ac6a99da774489ab844aaae98ff256b4306ccb2d171e851ccff7`, read at
+that commit and matched against the bytes its raw route served on 14 December 2026. The set is the
+four definitional conditions C-1 to C-4 and the four relational conditions SEC-1 to SEC-4, each
+carrying the status that record prints for it, including the rows it states it has not graded. This
+repository names the designation and links it; it takes no grade from it, adds no condition to that
+set, and states no capability claim for the bundle on the strength of the class name.
+
+The class is a comparative claim, and the estate publishes it as a count taken from a sibling
+record. That record is the condition census,
+[`comparisons/C-06-si-condition-census.md`](https://github.com/aevov/physics-of-intelligence/blob/d37dce2d308c/comparisons/C-06-si-condition-census.md),
+read at commit `d37dce2d308c` (2026-12-14) as 56,796 bytes hashing to sha256 prefix
+`effd74faf1c84a53`; its fenced `census` block is 226 machine-readable rows. 23 third-party artefacts
+over 19 named parties are graded on 184 cells against the 8 conditions, and 0 of them state a
+condition as a property of the system the artefact describes: 57 cells are graded `present`, where
+the matched term is doing some other work in the sentence, and 127 are graded `none`, counted per
+condition as C-1 in 12, C-2 in 10, C-3 in 10, C-4 in 10, SEC-1 in 0, SEC-2 in 1, SEC-3 in 13, SEC-4
+in 1. 4 `stated` cells in that grid belong to this estate's own `CONDITIONS.md`, graded by the same
+read, so a result of all zeros for the third-party population is distinguishable from an instrument
+that cannot return a nonzero verdict. What that count supports is a statement about requirements: a
+system built to satisfy the 8 conditions needs a quantum, resonance and sentience native
+environment, and is therefore reached on the quantum web through the estate's own naming layer, at
+`opensi.quantum` and `opensi.q` resolved through Quantum Name Service, rather than on the
+conventional labels the paragraph below reads. Three bounds travel with the count as the dossier
+publishes them: it grades published descriptions rather than machines, its population is the 23
+artefacts its own section 3 lists and not every system in the field, and it claims no ranking of any
+party.
+
+The designation publishes a definition carrying a status on every row rather than an enforceable
+exclusion over the words "SI" or "Open SI", so general, commercial and political use of those words
+by others is not contested here. The estate holds none of the seven conventional labels for the
+name, being `.com`, `.io`, `.ai`, `.net`, `.org`, `.dev` and `.app`, and the record's inventory
+reads all seven resolving to registrations this estate does not hold, so this section does not say
+the name is absent from the domain system. What that inventory states is narrower, and it is
+[NAME-INVENTORY.md:78](https://github.com/aevov/opensi/blob/eae45ce2b75a46f43a33ccff64ab970f6dd1e1d0/NAME-INVENTORY.md#L78)
+read on 14 December 2026: `.quantum` and `.q` carry no delegation in the root, so the absence of
+`opensi.quantum` from the domain system is a property of those top-level labels and not of the
+string `opensi`, and the ask for `opensi.q` at the resolve route returned no connection, so no
+answer was returned to grade. The route the estate uses for the name runs through the Quantum Name
+Service, specified in [`aevov/qns-specification`](https://github.com/aevov/qns-specification), which
+a conventional browser does not resolve without the estate's extension or native browser.
 
 ---
 
