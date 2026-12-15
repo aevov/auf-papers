@@ -406,7 +406,7 @@ record's own status column. No lyric, melody, recording, artist's name or likene
 and nothing there implies that any performer or rights holder is involved with this estate.
 
 The direction runs from these papers to that record. That record's
-[`README.md`](https://github.com/aevov/opensi/blob/6185531420dd6923761dc65c57493d5bca72b1d6/README.md),
+[`README.md`](https://github.com/aevov/opensi/blob/70a28cb780c35e53fc9288ccdefc738d22c0966f/README.md),
 read at the commit that wrote that file, reads its sense of *SI* from two files of this bundle at
 commit `dfd9031`:
 [`Embodied_Thermodynamic_Organism.pdf`](https://github.com/aevov/auf-papers/blob/dfd9031/Embodied_Thermodynamic_Organism.pdf)
@@ -464,7 +464,7 @@ by others is not contested here. The estate holds none of the seven conventional
 name, being `.com`, `.io`, `.ai`, `.net`, `.org`, `.dev` and `.app`, and the record's inventory
 reads all seven resolving to registrations this estate does not hold, so this section does not say
 the name is absent from the domain system. What that inventory states is narrower, and it is
-[NAME-INVENTORY.md:79](https://github.com/aevov/opensi/blob/6185531420dd6923761dc65c57493d5bca72b1d6/NAME-INVENTORY.md#L79)
+[NAME-INVENTORY.md:79](https://github.com/aevov/opensi/blob/70a28cb780c35e53fc9288ccdefc738d22c0966f/NAME-INVENTORY.md#L79)
 read on 15 December 2026: `.quantum` and `.q` carry no delegation in the root, so the absence of
 `opensi.quantum` from the domain system is a property of those top-level labels and not of the
 string `opensi`, and the ask for `opensi.q` at the resolve route returned no connection, so no
