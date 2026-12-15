@@ -393,8 +393,8 @@ claim register that separate what has an implementation path from what does not,
 The estate publishes that designation as a separate record,
 [`aevov/opensi`](https://github.com/aevov/opensi), rendered as a Space at
 [`wpwakanda/opensi`](https://huggingface.co/spaces/wpwakanda/opensi). Its
-[`DESIGNATION.md`](https://github.com/aevov/opensi/blob/eae45ce2b75a46f43a33ccff64ab970f6dd1e1d0/DESIGNATION.md)
-is read here at commit `eae45ce2b75a46f43a33ccff64ab970f6dd1e1d0`: 8,681 bytes, SHA-256
+[`DESIGNATION.md`](https://github.com/aevov/opensi/blob/aa7a1563f2d8d1ef77b25a49697bbaef4a5813d5/DESIGNATION.md)
+is read here at commit `aa7a1563f2d8d1ef77b25a49697bbaef4a5813d5`: 8,681 bytes, SHA-256
 `4729526054c47d4c81049bf98a242c8a1951a60fdf3ca863ce7be3954190a7d7`, which are the byte count and
 digest the raw route served at that commit on 14 December 2026. The Space's pages are read at
 [`index.html`](https://wpwakanda-opensi.static.hf.space/index.html),
@@ -406,17 +406,19 @@ record's own status column. No lyric, melody, recording, artist's name or likene
 and nothing there implies that any performer or rights holder is involved with this estate.
 
 The direction runs from these papers to that record. That record's
-[`README.md`](https://github.com/aevov/opensi/blob/eae45ce2b75a46f43a33ccff64ab970f6dd1e1d0/README.md)
-reads its sense of *SI* from two files of this bundle at commit `d85bfab`:
-[`Embodied_Thermodynamic_Organism.pdf`](https://github.com/aevov/auf-papers/blob/d85bfab/Embodied_Thermodynamic_Organism.pdf)
+[`README.md`](https://github.com/aevov/opensi/blob/b40cd829fbdf1ee54d63ed4640f1b962e05ec1d8/README.md),
+read at the commit that wrote that file, reads its sense of *SI* from two files of this bundle at
+commit `dfd9031`:
+[`Embodied_Thermodynamic_Organism.pdf`](https://github.com/aevov/auf-papers/blob/dfd9031/Embodied_Thermodynamic_Organism.pdf)
 at 173,298 bytes, SHA-256 `7a99fe0a2f4c07078a1349320335f03d7ef6f28560c0437978412f12d58b8540`, and
-[`LBM_Definition_Declaration.pdf`](https://github.com/aevov/auf-papers/blob/d85bfab/LBM_Definition_Declaration.pdf)
+[`LBM_Definition_Declaration.pdf`](https://github.com/aevov/auf-papers/blob/dfd9031/LBM_Definition_Declaration.pdf)
 at 679,941 bytes, SHA-256 `47cb7ba790351a1abb244a0de0b08b53510c7a13c825cea5af964a3f6157f694`, both
 rows dated by the manifesting commit `bdaa4c5` (2026-06-04) they print. Those figures are the ones
-[`ROOT-PDF-MANIFEST.md`](ROOT-PDF-MANIFEST.md) registers for the same two files at that commit, they
-are what `git show d85bfab:Embodied_Thermodynamic_Organism.pdf` and `git show
-d85bfab:LBM_Definition_Declaration.pdf` reproduce from this repository's object store, and they are
-what the two routes served on 14 December 2026. The bound the papers state travels with the
+[`ROOT-PDF-MANIFEST.md`](ROOT-PDF-MANIFEST.md) registers for the same two files, they are what
+`git show dfd9031:Embodied_Thermodynamic_Organism.pdf` and `git show
+dfd9031:LBM_Definition_Declaration.pdf` reproduce from this repository's object store, and the two
+blobs are the same objects at `d85bfab`, the commit an earlier version of that record read them at.
+The two routes served these bytes on 14 December 2026. The bound the papers state travels with the
 quotation and the record reproduces it rather than dropping it: "Spatial Intelligence as defined
 here is a theoretical requirement derived from the biological template and the AUF framework. No
 current robotic system implements all four layers as described." This repository states the
@@ -462,7 +464,7 @@ by others is not contested here. The estate holds none of the seven conventional
 name, being `.com`, `.io`, `.ai`, `.net`, `.org`, `.dev` and `.app`, and the record's inventory
 reads all seven resolving to registrations this estate does not hold, so this section does not say
 the name is absent from the domain system. What that inventory states is narrower, and it is
-[NAME-INVENTORY.md:78](https://github.com/aevov/opensi/blob/eae45ce2b75a46f43a33ccff64ab970f6dd1e1d0/NAME-INVENTORY.md#L78)
+[NAME-INVENTORY.md:79](https://github.com/aevov/opensi/blob/b40cd829fbdf1ee54d63ed4640f1b962e05ec1d8/NAME-INVENTORY.md#L79)
 read on 14 December 2026: `.quantum` and `.q` carry no delegation in the root, so the absence of
 `opensi.quantum` from the domain system is a property of those top-level labels and not of the
 string `opensi`, and the ask for `opensi.q` at the resolve route returned no connection, so no
