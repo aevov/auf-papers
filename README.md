@@ -406,7 +406,7 @@ record's own status column. No lyric, melody, recording, artist's name or likene
 and nothing there implies that any performer or rights holder is involved with this estate.
 
 The direction runs from these papers to that record. That record's
-[`README.md`](https://github.com/aevov/opensi/blob/7e5688ba47b78ae3377b77149ae0fc644cc77bde/README.md),
+[`README.md`](https://github.com/aevov/opensi/blob/700f0e7890aa1b42ee9bd1f4ba04d5ab37d14c61/README.md),
 read at the commit that wrote that file, reads its sense of *SI* from two files of this bundle at
 commit `dfd9031`:
 [`Embodied_Thermodynamic_Organism.pdf`](https://github.com/aevov/auf-papers/blob/dfd9031/Embodied_Thermodynamic_Organism.pdf)

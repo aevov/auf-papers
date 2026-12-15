@@ -102,9 +102,9 @@ figures the raw route served at that read — rendered at
 [`index.html`](https://wpwakanda-opensi.static.hf.space/index.html) and
 [`conditions.html`](https://wpwakanda-opensi.static.hf.space/conditions.html), both read HTTP 200 at the
 2026-12-14T16:16Z stamp. That record's
-[`README.md`](https://github.com/aevov/opensi/blob/7e5688ba47b78ae3377b77149ae0fc644cc77bde/README.md) quotes
-those two rows of the register above for the sense of SI the designation uses, routes both at `dfd9031`
-(`dfd9031a10defbe8da091b53529a98bd74b3f767`), whose figures the bundle carries
+[`README.md`](https://github.com/aevov/opensi/blob/700f0e7890aa1b42ee9bd1f4ba04d5ab37d14c61/README.md) quotes
+those two rows of the register above for the sense of SI the designation uses, routes both at `bdaa4c5`
+(`bdaa4c54e6b3f2c029c04bf918e153739e9cdb0c`), whose figures the bundle carries
 unchanged on its published branch, and
 prints for [`Embodied_Thermodynamic_Organism.pdf`](https://github.com/aevov/auf-papers/blob/dfd9031a10defbe8da091b53529a98bd74b3f767/Embodied_Thermodynamic_Organism.pdf)
 173,298 bytes with `7a99fe0a2f4c07078a1349320335f03d7ef6f28560c0437978412f12d58b8540`, and for
