@@ -102,7 +102,7 @@ figures the raw route served at that read — rendered at
 [`index.html`](https://wpwakanda-opensi.static.hf.space/index.html) and
 [`conditions.html`](https://wpwakanda-opensi.static.hf.space/conditions.html), both read HTTP 200 at the
 2026-12-14T16:16Z stamp. That record's
-[`README.md`](https://github.com/aevov/opensi/blob/4bfb95267f8c6b1725e1f72a3d768ddfeb22243b/README.md) quotes
+[`README.md`](https://github.com/aevov/opensi/blob/4b47e1c6c4079475ccdb957b641d8a8e539f7497/README.md) quotes
 those two rows of the register above for the sense of SI the designation uses, routes both at `dfd9031`
 (`dfd9031a10defbe8da091b53529a98bd74b3f767`), whose figures the bundle carries
 unchanged on its published branch, and
