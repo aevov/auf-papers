@@ -92,22 +92,24 @@ addressing table. See section 3 of that record's
 The substrate class that two of the documents registered above define — `Embodied_Thermodynamic_Organism.pdf`
 and `LBM_Definition_Declaration.pdf` — now carries a designation of its own:
 [`aevov/opensi`](https://github.com/aevov/opensi), read at commit
-`eae45ce2b75a46f43a33ccff64ab970f6dd1e1d0` on 2026-12-14T16:16Z, which is that
-record's tip at the read. The text cited here is
-[`DESIGNATION.md`](https://github.com/aevov/opensi/blob/eae45ce2b75a46f43a33ccff64ab970f6dd1e1d0/DESIGNATION.md)
-at that commit — 8,681 bytes, `4729526054c47d4c81049bf98a242c8a1951a60fdf3ca863ce7be3954190a7d7`, the same
+`eae45ce2b75a46f43a33ccff64ab970f6dd1e1d0` on 2026-12-14T16:16Z, which was that
+record's tip at the read. Each file route below names the commit that last wrote that file, so a commit
+touching some other file in that record moves no pin here. The text cited here is
+[`DESIGNATION.md`](https://github.com/aevov/opensi/blob/aa7a1563f2d8d1ef77b25a49697bbaef4a5813d5/DESIGNATION.md)
+— 8,681 bytes, `4729526054c47d4c81049bf98a242c8a1951a60fdf3ca863ce7be3954190a7d7`, the same
 figures the raw route served at that read — rendered at
 [`spaces/wpwakanda/opensi`](https://huggingface.co/spaces/wpwakanda/opensi) and served from
 [`index.html`](https://wpwakanda-opensi.static.hf.space/index.html) and
 [`conditions.html`](https://wpwakanda-opensi.static.hf.space/conditions.html), both read HTTP 200 at the
 2026-12-14T16:16Z stamp. That record's
-[`README.md`](https://github.com/aevov/opensi/blob/eae45ce2b75a46f43a33ccff64ab970f6dd1e1d0/README.md) quotes
-those two rows of the register above for the sense of *SI* the designation uses, routes both at `d85bfab`
-(`d85bfab5edd513d5f0385f3b832be34a1ae3e5fe`), whose figures the bundle carries
+[`README.md`](https://github.com/aevov/opensi/blob/4bfb95267f8c6b1725e1f72a3d768ddfeb22243b/README.md) quotes
+those two rows of the register above for the sense of SI the designation uses, routes both at `dfd9031`
+(`dfd9031a10defbe8da091b53529a98bd74b3f767`), whose figures the bundle carries
 unchanged on its published branch, and
-prints for them 173,298 bytes with `7a99fe0a2f4c07078a1349320335f03d7ef6f28560c0437978412f12d58b8540` and
-679,941 bytes with
-`47cb7ba790351a1abb244a0de0b08b53510c7a13c825cea5af964a3f6157f694`: the figures those two rows carry here, so a
+prints for [`Embodied_Thermodynamic_Organism.pdf`](https://github.com/aevov/auf-papers/blob/dfd9031a10defbe8da091b53529a98bd74b3f767/Embodied_Thermodynamic_Organism.pdf)
+173,298 bytes with `7a99fe0a2f4c07078a1349320335f03d7ef6f28560c0437978412f12d58b8540`, and for
+[`LBM_Definition_Declaration.pdf`](https://github.com/aevov/auf-papers/blob/dfd9031a10defbe8da091b53529a98bd74b3f767/LBM_Definition_Declaration.pdf)
+679,941 bytes with `47cb7ba790351a1abb244a0de0b08b53510c7a13c825cea5af964a3f6157f694`: the figures those two rows carry here, so a
 reader checks the citation against the served bytes rather than against a paraphrase. The direction is one way.
 These papers sit on the class that record names, and the record takes its definition from these dated files
 rather than the reverse. Two bounds stay stated. The files are sealed, so this register gains no row here and no
