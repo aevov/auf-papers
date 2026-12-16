@@ -106,9 +106,9 @@ figures the raw route served at that read — rendered at
 those two rows of the register above for the sense of SI the designation uses, routes both at `bdaa4c5`
 (`bdaa4c54e6b3f2c029c04bf918e153739e9cdb0c`), whose figures the bundle carries
 unchanged on its published branch, and
-prints for [`Embodied_Thermodynamic_Organism.pdf`](https://github.com/aevov/auf-papers/blob/dfd9031a10defbe8da091b53529a98bd74b3f767/Embodied_Thermodynamic_Organism.pdf)
+prints for [`Embodied_Thermodynamic_Organism.pdf`](https://github.com/aevov/auf-papers/blob/bdaa4c54e6b3f2c029c04bf918e153739e9cdb0c/Embodied_Thermodynamic_Organism.pdf)
 173,298 bytes with `7a99fe0a2f4c07078a1349320335f03d7ef6f28560c0437978412f12d58b8540`, and for
-[`LBM_Definition_Declaration.pdf`](https://github.com/aevov/auf-papers/blob/dfd9031a10defbe8da091b53529a98bd74b3f767/LBM_Definition_Declaration.pdf)
+[`LBM_Definition_Declaration.pdf`](https://github.com/aevov/auf-papers/blob/bdaa4c54e6b3f2c029c04bf918e153739e9cdb0c/LBM_Definition_Declaration.pdf)
 679,941 bytes with `47cb7ba790351a1abb244a0de0b08b53510c7a13c825cea5af964a3f6157f694`: the figures those two rows carry here, so a
 reader checks the citation against the served bytes rather than against a paraphrase. The direction is one way.
 These papers sit on the class that record names, and the record takes its definition from these dated files
@@ -119,3 +119,14 @@ commercial and political use of those words by others is not contested there; th
 conventional domain labels for the name and routes it through the Quantum Name Service
 ([`aevov/qns-specification`](https://github.com/aevov/qns-specification)), which a conventional browser does not
 resolve without the estate's extension or native browser.
+
+Route correction, stamped 2026-12-16T22:41:01Z. The two routes in the paragraph above, at lines 109 and 111, named
+`dfd9031a10defbe8da091b53529a98bd74b3f767`, the commit that last wrote this file on
+2026-12-14T08:23:06-08:00 and wrote neither PDF. Both now name
+`bdaa4c54e6b3f2c029c04bf918e153739e9cdb0c` (2026-06-04T13:43:04-07:00), the commit that last wrote both
+files. That is what this register's "Committed here" column names for both rows, what the Open SI record's
+README routes at, and what `opensi-repo/make_record.py` derives as the route pin from a writer read of the
+two files. No figure moved: both files read the same two digests at either commit, so this corrects a pin
+and changes no byte count. A route cannot be derived from this file, because this file's writer commit
+moves with every estate re-pin. It read `dfd9031a` on 2026-12-14, `5ba863fda9d9587670fc20b82f5ac02948f208bf`
+at 2026-12-16T00:32:35-08:00, and it moves again with the commit carrying this note.
