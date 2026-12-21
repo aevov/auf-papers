@@ -30,6 +30,17 @@ curl -sL "https://raw.githubusercontent.com/aevov/auf-papers/master/Afolabi_Prog
   2026-12-13T01:52Z. Each raw route answered HTTP 200 with the byte count in the table below, and the
   digest of the downloaded bytes equalled the local file's for all eight. The ninth file, added
   2026-12-21, carries its own served read in the bullet beneath this one.
+- The ninth file's served read, taken at 2026-12-21T17:23:20Z against commit
+  `0f8c26280d38bd396d5c6448ed6dc2e74f71bf14`, the tip `master` named after the register commit was
+  pushed. `curl -sL
+  https://raw.githubusercontent.com/aevov/auf-papers/master/qct-vs-auf-opensi-delineation-paper-v2.pdf`
+  answered HTTP 200 at 192,923 bytes, and `sha256sum` of the downloaded bytes read
+  `fdbbdc4ec6677e46dc5a3c7af02307d9d3334cabeb558ced4c3aec31e9f8db68`, equal to the local file's;
+  `cmp` of the two reports no differing byte. This register and `README.md` read HTTP 200 at 13,799 and
+  49,183 bytes on the same stamp and are byte-identical to the pushed tree, so the row below and the
+  section it names are the served text and not a draft. Read the route with the space-free filename the
+  register carries; no `%20` escape is needed for this file, unlike
+  `Afolabi_Progenitor_Consortium_2026%20established.pdf` above.
 - Page counts and the superseded-name counts come from `pdfinfo` and from `pdftotext -layout <file> - |
   grep -c Yishai` run on these files. `grep -c` counts matching lines, not occurrences, so the column
   named below is a floor on the number of times the form is printed.
