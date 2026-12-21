@@ -332,14 +332,15 @@ pdftotext -layout /tmp/csr.pdf - | grep -c "8,324"   # 1, counted from that PDF'
 
 ---
 
-## ✦ The eight root documents, and the record that specifies the language archive (added 2026-12-13)
+## ✦ The root documents, and the record that specifies the language archive (added 2026-12-13)
 
-Eight PDF documents are committed at this repository's root. Before this section, no register in the
-repository named any of them with its digest: six of the eight appear nowhere in this README, and the
-two that do — [`LBM_Definition_Declaration.pdf`](LBM_Definition_Declaration.pdf) at the Q-LBM section
-above and [`Cultural_Structural_Resonance.pdf`](Cultural_Structural_Resonance.pdf) at the settlement
-credential section — appear inside sections about another subject. `index.html` names none of the eight
-(`grep -c` against each filename: 0 for all eight, on the 10,820-byte file).
+Eight PDF documents were committed at this repository's root when this section was written; the
+register carries nine since 2026-12-21, the ninth named in the section below. Before this section, no
+register in the repository named any of them with its digest: six of the eight appear nowhere in this
+README, and the two that do — [`LBM_Definition_Declaration.pdf`](LBM_Definition_Declaration.pdf) at the
+Q-LBM section above and [`Cultural_Structural_Resonance.pdf`](Cultural_Structural_Resonance.pdf) at the
+settlement credential section — appear inside sections about another subject. `index.html` names none of
+the eight (`grep -c` against each filename: 0 for all eight, on the 10,820-byte file).
 
 [`ROOT-PDF-MANIFEST.md`](ROOT-PDF-MANIFEST.md) is now that register: one row per root document with its
 byte count, SHA-256, the title as printed on the file's first page, its page count, the commit that
@@ -347,7 +348,7 @@ added it, and the number of lines carrying a superseded author-name form. Scope 
 here, because the repository already carries a manifest:
 [`papers-2026-10-12/PAPER-MANIFEST.md`](papers-2026-10-12/PAPER-MANIFEST.md) covers the 58-document
 bundle inside `papers-2026-10-12/` and gains no root rows, so the two registers together index the
-eight root PDFs and the 57 published bundle PDFs, with the one superseded bundle document recorded
+nine root PDFs and the 57 published bundle PDFs, with the one superseded bundle document recorded
 there but not published.
 
 Read the register against the tree:
@@ -355,19 +356,20 @@ Read the register against the tree:
 ```bash
 cd auf-papers
 for f in *.pdf; do printf "%s  %s\n" "$(sha256sum "$f" | cut -c1-16)" "$f"; done
-# eight lines; each prefix equals the first 16 characters of that file's sha256 row
+# nine lines; each prefix equals the first 16 characters of that file's sha256 row
 # in ROOT-PDF-MANIFEST.md, and the served bytes match them at the raw routes that file lists
 ```
 
-Seven of the eight root files print a superseded variant of the author's legal name in their text
+Seven of the nine root files print a superseded variant of the author's legal name in their text
 layer. The owner's canonical legal-author name is Babatope Afolabi (ORCID 0009-0002-9146-2587), ruled
 2026-11-19. The files are sealed: editing a digest-pinned PDF changes the digest both this repository's
 register and [`aevov/aevcoin`](https://github.com/aevov/aevcoin) publish, so the handling is the dated
 erratum rather than a rewrite — row E1 of
 [`ERRATA.md`](https://github.com/aevov/cultural-structural-resonance/blob/64fd171d522899d8edc9e2d92123d541491d2d87/ERRATA.md#e1-author-name-form-2026-12-13)
 in the language record, which counts each affected public surface, plus the corrected HTML renderings
-in the paper library Space. `NonEntity_Consciousness_Afolabi.pdf` prints "Afolabi, Babatope" and needs
-no note.
+in the paper library Space. Two root files need no note: `NonEntity_Consciousness_Afolabi.pdf` prints
+"Afolabi, Babatope", and `qct-vs-auf-opensi-delineation-paper-v2.pdf` prints the canonical form twice
+and the superseded form zero times.
 
 The root document that now carries a designated record of its own is
 [`Cultural_Structural_Resonance.pdf`](Cultural_Structural_Resonance.pdf) — 214,991 bytes,
@@ -383,6 +385,123 @@ an implementation path from the claims that do not, and six dated errata. It pub
 mechanism, no coordinate assignment, no routing layer and no addressing table: the boundary is stated
 in section 3 of that record's
 [`LICENSE`](https://github.com/aevov/cultural-structural-resonance/blob/64fd171d522899d8edc9e2d92123d541491d2d87/LICENSE).
+
+---
+
+## ✦ A third-party delineation of Quantum Cell Theory against AUF and Open SI (added 2026-12-21)
+
+[`qct-vs-auf-opensi-delineation-paper-v2.pdf`](qct-vs-auf-opensi-delineation-paper-v2.pdf) is the ninth
+root document: 192,923 bytes, SHA-256
+`fdbbdc4ec6677e46dc5a3c7af02307d9d3334cabeb558ced4c3aec31e9f8db68`, three pages, added at `8866e4f` on
+2026-12-21. Its document metadata prints Title "(anonymous)" and Author "(anonymous)", and its producer
+string is "ReportLab PDF Library - (opensource)". It is a third-party technical delineation, and this
+repository publishes it as received: the file is sealed, the digest above is the register's pin, and no
+text in it has been edited.
+
+The paper audits Quantum Cell Theory (QCT), authored by Andrew Gerard Lizzio, across two Zenodo
+deposits — 14597877 (v1.0, 2025-01-04) and 20199519 (v32, "Passengers in the Flow", 2026-05-15) —
+against AUF, Open SI, the base-20 qudit substrate and Conjectures YM-1 and NS-1. Neither QCT record was
+cited anywhere in this estate before this file arrived: a `grep -rn` over the repository's markdown,
+HTML, Python and text files for `14597877`, `20199519`, `Quantum Cell Theory` and `Lizzio` returned one
+line, which is the register row in
+[`ROOT-PDF-MANIFEST.md`](ROOT-PDF-MANIFEST.md).
+
+Its four printed axes, each with the surface where this estate grades the same subject:
+
+| Axis | What the paper states | Where this estate grades it |
+|---|---|---|
+| The number 20 | QCT's `N_c = 20` counts cells in a topological Hopf-knot soliton; AUF's `H_20 = C^20` is a qudit carrier space. The paper reads them as different kinds of object that happen to share a numeral. | The base-20 qudit carrier, dated at Zenodo 18407686 (2026-01-28) in [`aevov/qnc-native`](https://github.com/aevov/qnc-native), and paper 50 [`50_lattice_cascade_dimensional_mapping.html`](50_lattice_cascade_dimensional_mapping.html) |
+| The geometric manifold | QCT works on the Bergman domain `D_5`; the estate's cascade runs `P_48 → Λ_24 → E_8 → D_4 → A_2 → S_1`. | [`50_lattice_cascade_dimensional_mapping.html`](50_lattice_cascade_dimensional_mapping.html), and the [`aevov/thermics`](https://github.com/aevov/thermics) condition specification |
+| The substrate audit | QCT satisfies 0 of the 8 Open SI conditions, and specifies no compute instruction set, no non-isomorphic metric compression proof and no observer-portal operator. | [`C-06-si-condition-census.md`](https://github.com/aevov/physics-of-intelligence/blob/main/comparisons/C-06-si-condition-census.md), which grades 25 artefacts over 200 cells |
+| Millennium priority | AUF's YM-1 and NS-1 applications precede QCT v32 by two to four months. | [`49_millennium_prize_priority.html`](49_millennium_prize_priority.html) and the priority record at [`wpwakanda/yang-mills-priority`](https://huggingface.co/spaces/wpwakanda/yang-mills-priority), whose dated chain names Zenodo 19226112 deposited 2026-03-25T21:17:31Z |
+
+### How this delineation relates to the Sophontic and Jev demarcation
+
+This estate already grades two 2026 third-party announcements against the same eight-condition rubric
+the QCT paper uses, and the two exercises are complementary rather than redundant. The earlier work is
+[`C-05-parties-not-in-this-class.md`](https://github.com/aevov/physics-of-intelligence/blob/main/comparisons/C-05-parties-not-in-this-class.md),
+which records Sophontic, Inc. and TypeSafe AI — the publisher of Jev — as parties whose published text
+uses substrate and geometry vocabulary without claiming a physical substrate, and
+[`C-06-si-condition-census.md`](https://github.com/aevov/physics-of-intelligence/blob/main/comparisons/C-06-si-condition-census.md),
+which grades every party's artefact against C-1 through C-4 and SEC-1 through SEC-4. The QCT paper
+applies that rubric to a framework rather than to a product.
+
+The graded reads, all taken from the `COND party=` rows of the served C-06 file at
+`effd74faf1c84a538888ea75b2b06589a62a91963c4a498c920ff24acbadc54b` (56,796 bytes, read
+2026-12-21T17:17Z):
+
+| Subject | Artefact graded | Conditions present or stated | Conditions none |
+|---|---|---|---|
+| Jev (TypeSafe AI) | announcement, extracted text, 13,807 bytes | 0 of 8 | 8 |
+| Sophontic, Inc. | homepage, extracted text, 2,629 bytes | 2 of 8 — C-1 and C-2 | 6 |
+| Sophontic, Inc. | `llms.txt`, 3,339 bytes | 1 of 8 — C-1 | 7 |
+| QCT v32 (this paper's own audit) | the v32 preprint, as the paper reads it | 0 of 8, per its section 4 | 8 |
+
+Three differences of kind separate these four rows, and each is stated in the source rather than inferred
+here. First, the subject: Jev and Sophontic are engineering proposals inside the weight-carried class —
+C-05 section 6 records that "Neither party claims a physical substrate, and neither is asked to" — while
+QCT is a cosmological and particle-soliton model whose paper states it "specifies no compute instruction
+set". Second, the instrument: C-06's verdicts are stem reads of published text, so a `none` verdict says
+the document does not carry the condition's vocabulary, and C-05 section 7 states plainly that "It does
+not read any weights or run any model". The QCT paper's 0-of-8 read is an audit of a framework's stated
+contents by its author, not a stem census. Third, the direction: C-05 grades parties the estate did not
+designate, and says of them that they are "graded here as *not applicable* rather than as wrong"; this
+paper grades a competing framework and asserts priority over it.
+
+The agreement worth recording is the rubric itself. Two independent readings of two unrelated subjects —
+a 2026 model announcement and a cosmological preprint — land on the same eight conditions, and the
+estate's reference rows in C-06 read all eight as `stated` or `present` in
+[`thermics/CONDITIONS.md`](https://github.com/aevov/thermics/blob/4b1de42b0f25e265120229e603f317a8c26749d5/CONDITIONS.md)
+and [`opensi/DESIGNATION.md`](https://github.com/aevov/opensi/blob/aa7a1563f2d8d1ef77b25a49697bbaef4a5813d5/DESIGNATION.md).
+The condition set is the shared instrument, and it is the reason a reader can compare a framework audit
+against a product announcement at all.
+
+### What this section does not take from the paper
+
+The paper's section 4 carries a column reading the estate's own status, and on SEC-1 through SEC-4 that
+column prints "Declared, not graded", with the qualifier it gives for each — `M = ⟨Ψ|M|Ψ'⟩`, Chern
+`C = ±1`, an external biological path, an RFSoC XRU50 / RPP route. That is the third party's read of
+estate specification text. The estate's own graded read of the same eight conditions is C-06's two
+reference rows, and the two instruments grade different subjects: C-06 grades whether a published
+document states the condition, the paper grades whether a framework's model carries it, and neither
+grades a run of an implementation.
+
+The paper's page 3 names five instruments under "Verification & Evidence Discipline". Each is read below
+against the tree this estate serves at 2026-12-21T17:20Z, and two of the five read HTTP 404 at the paths
+the paper's naming implies:
+
+| The paper's naming | The served read at 2026-12-21T17:20Z |
+|---|---|
+| AFT-Q kernel `aftq.c` | Not served under that name. `lib/aftq/` in [`aevov/afolabi-unified-framework`](https://github.com/aevov/afolabi-unified-framework) at master is a Python package of two files, `__init__.py` at 522 bytes and `core.py` at 4,881 bytes, and a rooted `find` over this working tree's 123 directories returns 0 paths matching `aftq*.c`. `core.py` opens "AFT-Q: Quantum-Native Compression Interface" and states AFT-Q "represents the theoretical framework for quantum-coherent compression on distributed mesh infrastructure". |
+| Differential verification `make aftq-verify` | Not served. `Makefile` at master reads HTTP 404, and so do `tools/aftq-ref` and `tools/aftq-vectors.json`, the two paths the estate's own proposal page names as that target's inputs. The string `aftq-verify` occurs on 3 lines of this working tree, all three inside `brax3-zip/01-cr8os-brax3-collaboration-showcase.html` at lines 1411, 1685 and 1720, which is a milestone proposal and not a build target. That HTML is not served at a route this section could cite, so it is named as a working-tree path. |
+| Deterministic gate `check_opensi.py` | Served. [`aevov/opensi`](https://github.com/aevov/opensi) at main, HTTP 200, 65,696 bytes, sha256 first 16 `5f1c854f8c3fd61c`; this estate's local copy at `opensi-repo/check_opensi.py` carries the same digest. The served path is that repository's root, so the local directory name is not a route. |
+| Neuronance v4.0 WASM | Served as source. [`aevov/neuronance`](https://github.com/aevov/neuronance) at main carries `wave4-wasm/` with 11 Rust files under `src/` plus `Cargo.toml` and `Cargo.lock`, and `src/wasm-bridge.mjs`. Its own title line reads "Neuronance is Wave 4 Neuroresonance Evaluation Suite v4.0", and `wave4-wasm/src/hash.rs` carries 16 case-insensitive lines matching `blake3`. This section reads the file list and does not build it. |
+| QNS hybrid FIPS 204 ML-DSA-65 + BIP-340 Schnorr | Served as text. [`aevov/qnc-native`](https://github.com/aevov/qnc-native) at main: its README carries 4 lines matching `ML-DSA-65`, 7 matching `BIP-340` and 1 matching `FIPS-204`. `grep -c` counts lines, so each figure is a floor. |
+
+A filename in a third party's paragraph is not a route this estate serves, so the two rows above that
+read 404 are recorded as the paper names them and then read against the tree, rather than restated as a
+path. This section publishes no result from any of the five instruments — no run, no gate verdict, no
+build — and repeats none of the paper's characterisations of estate status as an estate measurement.
+
+The priority read is the one place the paper and the estate's own record agree on a date, and the
+agreement is checkable rather than asserted. The paper states that AUF's Millennium Prize Applications
+are anchored by Zenodo 18407686 (2026-01-28) and 18913463 (2026-03-08) and precede QCT v32 (2026-05-15).
+The estate's priority record names the same two foundation records, plus Zenodo 19226112 deposited
+2026-03-25T21:17:31Z for `AUF_Millennium_Prize_Applications.docx`. Both dates fall before 2026-05-15,
+so the paper's ordering matches the dated chain this estate publishes; the paper adds no date the estate
+does not already hold, and the estate takes from it no date it does not already hold.
+
+Read the file against its register row:
+
+```bash
+cd auf-papers
+sha256sum qct-vs-auf-opensi-delineation-paper-v2.pdf
+# fdbbdc4ec6677e46dc5a3c7af02307d9d3334cabeb558ced4c3aec31e9f8db68
+pdfinfo qct-vs-auf-opensi-delineation-paper-v2.pdf | grep -E '^Pages|^Title|^Author'
+# Pages: 3, Title: (anonymous), Author: (anonymous)
+git log --diff-filter=A --format='%h %aI' -- qct-vs-auf-opensi-delineation-paper-v2.pdf
+# 8866e4f 2026-12-21T09:14:15-08:00
+```
 
 ---
 

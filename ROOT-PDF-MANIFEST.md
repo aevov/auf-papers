@@ -1,9 +1,9 @@
-# ROOT-PDF-MANIFEST — the eight PDF documents at the repository root
+# ROOT-PDF-MANIFEST — the nine PDF documents at the repository root
 
 Scope: the PDF files committed at the root of `aevov/auf-papers`.
 [PAPER-MANIFEST.md](papers-2026-10-12/PAPER-MANIFEST.md) is scoped to the 58-document bundle inside
 `papers-2026-10-12/` and carries no row for a root file, which is why the root documents have their
-own register here. The two registers together cover every PDF this repository serves: eight at the
+own register here. The two registers together cover every PDF this repository serves: nine at the
 root, 57 published in the bundle folder, and one bundle document (`wave-1-to-7-scale-and-neurosymbolic-origins-report.pdf`)
 recorded there with its digest but superseded by its `-v2` revision.
 
@@ -26,22 +26,26 @@ curl -sL "https://raw.githubusercontent.com/aevov/auf-papers/master/Afolabi_Prog
 
 ## Publication record
 
-- All eight files were served byte-identically from `master` at the read of 2026-12-13T01:52Z. Each raw
-  route answered HTTP 200 with the byte count in the table below, and the digest of the downloaded
-  bytes equalled the local file's for all eight.
+- The eight files present at that read were served byte-identically from `master` at the read of
+  2026-12-13T01:52Z. Each raw route answered HTTP 200 with the byte count in the table below, and the
+  digest of the downloaded bytes equalled the local file's for all eight. The ninth file, added
+  2026-12-21, carries its own served read in the bullet beneath this one.
 - Page counts and the superseded-name counts come from `pdfinfo` and from `pdftotext -layout <file> - |
   grep -c Yishai` run on these files. `grep -c` counts matching lines, not occurrences, so the column
   named below is a floor on the number of times the form is printed.
-- Seven of the eight carry a superseded variant of the author's legal name in their text layer. The
+- Seven of the nine carry a superseded variant of the author's legal name in their text layer. The
   owner's canonical legal-author name is "Babatope Afolabi" (ORCID 0009-0002-9146-2587), as ruled
   2026-11-19 and as recorded in row E1 of the designated record's
   [ERRATA.md](https://github.com/aevov/cultural-structural-resonance/blob/64fd171d522899d8edc9e2d92123d541491d2d87/ERRATA.md).
-  `NonEntity_Consciousness_Afolabi.pdf`
-  prints "Afolabi, Babatope" and is the one root document that needs no such note.
+  Two root documents need no such note: `NonEntity_Consciousness_Afolabi.pdf` prints "Afolabi,
+  Babatope", and `qct-vs-auf-opensi-delineation-paper-v2.pdf` prints "Babatope Afolabi" twice, which is
+  the canonical form, and carries the superseded form zero times.
 - These files are sealed. A digest-pinned PDF cannot be corrected without changing the digest this
   register and the records that cite it publish, so the handling is this dated note and the corrected
-  HTML renderings elsewhere in the estate, not an edit of any file below.
-- Money scan of the extracted text of all eight files: `grep -cE '\$[0-9]'` returns 0 for each, so no
+  HTML renderings elsewhere in the estate, not an edit of any file below. The ninth file is sealed in
+  the same way and for a stronger reason: it is a third-party document, so the estate's handling of it
+  is the digest and the dated note, never an edit of its text.
+- Money scan of the extracted text of all nine files: `grep -cE '\$[0-9]'` returns 0 for each, so no
   root document states a price or an amount per unit.
 - The repository's upload commits are recorded in `git log --diff-filter=A --name-only` and are cited
   per file in the last column.
@@ -58,6 +62,7 @@ curl -sL "https://raw.githubusercontent.com/aevov/auf-papers/master/Afolabi_Prog
 | [Embodied_Thermodynamic_Organism.pdf](Embodied_Thermodynamic_Organism.pdf) | 173,298 | `7a99fe0a2f4c07078a1349320335f03d7ef6f28560c0437978412f12d58b8540` | The Embodied Thermodynamic Organism — Continuous State, Intrinsic Autonomy, and the Preconditions for Living Robots. Masthead prints the year 2026 with no month | 14 | 2 | `bdaa4c5` 2026-06-04 |
 | [LBM_Definition_Declaration.pdf](LBM_Definition_Declaration.pdf) | 679,941 | `47cb7ba790351a1abb244a0de0b08b53510c7a13c825cea5af964a3f6157f694` | LBM — A Term with Multiple Precise and Simultaneous Meanings. Dated May 2026 | 22 | 6 | `bdaa4c5` 2026-06-04 |
 | [NonEntity_Consciousness_Afolabi.pdf](NonEntity_Consciousness_Afolabi.pdf) | 188,615 | `8dd80e1d0a1fd368f2415e4dc03471a326178a3caf516006c9a74ed53d3ac265` | Non-Entity Consciousness and the Mirror Relay — A Formal Framework for AI Consciousness Classification on the Continuum from Classical Substrate to Relayed Field Coherence | 9 | 0 | `bdaa4c5` 2026-06-04 |
+| [qct-vs-auf-opensi-delineation-paper-v2.pdf](qct-vs-auf-opensi-delineation-paper-v2.pdf) | 192,923 | `fdbbdc4ec6677e46dc5a3c7af02307d9d3334cabeb558ced4c3aec31e9f8db68` | Architectural & Physical Delineation: Quantum Cell Theory (v1.0–v32) vs. AUF & Open SI — a comparative audit of Zenodo 14597877 (January 2025) and 20199519 (May 2026). The banner above the title reads "TECHNICAL DELINEATION PAPER · REVISED FOR QCT V32 (PASSENGERS IN THE FLOW)". Document metadata prints Title "(anonymous)" and Author "(anonymous)" | 3 | 0 | `8866e4f` 2026-12-21 |
 
 The add commits read as `2026-06-04T13:43:04-07:00` for `bdaa4c5` and `2026-07-14T16:23:01-04:00` for
 `169c3e7`; the column prints the date part of the author stamp. Read any row with
