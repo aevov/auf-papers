@@ -147,15 +147,21 @@ announcements listed in Chapter 49, Section 49.4.
 
 ## ✦ Paper library Space (added 2026-12-12)
 
-The same 98 files are published as a reading site:
+The same 99 files are published as a reading site:
 [`spaces/wpwakanda/auf-library`](https://huggingface.co/spaces/wpwakanda/auf-library), tip
-`e3415c3aac30b43208d989883114179a46d6ca82` (read 2026-12-13T03:56Z), built from the manifest in
+`11950e70f794764661e7f263f2d210836c36bfcd` (read 2026-12-21T18:27:45Z), built from the manifest in
 [`datasets/wpwakanda/aevov-papers`](https://huggingface.co/datasets/wpwakanda/aevov-papers). The tip first recorded
-in this section was `cd9dea67be4773d87be36f295b5c55d7fe1d9388` on 2026-12-12T02:14:58Z; fourteen rebuilds followed
-it, the last on 2026-12-13T03:20:29Z registering the language record indexed further down, and the 98-file count
-with the verifier output beneath it is read against the current tip.
+in this section was `cd9dea67be4773d87be36f295b5c55d7fe1d9388` on 2026-12-12T02:14:58Z; eighty-nine rebuilds
+followed it, the last on 2026-12-21T18:16:56Z publishing the 99-document tree, and the 99-file count with the
+verifier output beneath it is read against the current tip.
 
-The 98 are 42 documents from this bundle, 51 chapters of Volume II in order, and 5 standalone papers. Each
+The manifest records the commit each row was read at, and the corpus now spans two commits: 98 rows at
+`b08e0e8d47e1c55ed1b50c26f96aa980105ee1bf` (10 December 2026) and 1 at
+`8866e4f467e9eac7182c301cd8d704dec3935fd8` (21 December 2026), which added this repository's ninth root
+document. No single commit holds every file, so the library's verify block reads each row against the commit
+that row names rather than checking out one tip.
+
+The 99 are 42 documents from this bundle, 51 chapters of Volume II in order, and 6 standalone papers. Each
 has a reading page with its canonical file and its SHA-256 beside the text, and the page prints the dataset
 path and the source-commit path as two separate rows, because they differ: the dataset carries the bundle
 under `auf-2026-10-12/` and this repository carries it under `papers-2026-10-12/`.
@@ -169,7 +175,7 @@ digest and byte count against the manifest. Read short form:
 curl -sL "https://wpwakanda-auf-library.static.hf.space/search/index.json" -o index.json
 curl -sL "https://huggingface.co/datasets/wpwakanda/aevov-papers/resolve/main/manifest.csv" -o manifest.csv
 python3 -c "import csv,json; ix={d['canonical'] for d in json.load(open('index.json'))}; rows=list(csv.DictReader(open('manifest.csv'))); print('manifest rows', len(rows), '| library entries', len(ix), '| not indexed', len({r['path'] for r in rows} - ix))"
-# manifest rows 98 | library entries 98 | not indexed 0
+# manifest rows 99 | library entries 99 | not indexed 0
 ```
 
 The full command, which also re-reads each file's bytes from the repository, is on that page. Digests are
@@ -427,7 +433,7 @@ which grades every party's artefact against C-1 through C-4 and SEC-1 through SE
 applies that rubric to a framework rather than to a product.
 
 The graded reads, all taken from the `COND party=` rows of the served C-06 file at
-`effd74faf1c84a538888ea75b2b06589a62a91963c4a498c920ff24acbadc54b` (56,796 bytes, read
+`effd74faf1c84a538888ea75b2b06589a62a91963c4a498c920ff24acbadc54b` (56,796 bytes, SHA-256, read
 2026-12-21T17:17Z):
 
 | Subject | Artefact graded | Conditions present or stated | Conditions none |
